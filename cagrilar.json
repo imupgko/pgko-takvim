@@ -190,94 +190,139 @@
     "url": "https://tubitak.gov.tr/sites/default/files/2026-11/OHAMR_2027_Ulusal_Basvuru_Kurallari.pdf"
   },
   {
-    "id": "ab-HORIZON-WIDERA-2027-05-ERA-03",
+    "id": "ab-HORIZON-EIC-2027-DEFENCE-01",
     "kurum": "AB",
-    "baslik": "HORIZON-WIDERA-2027-05-ERA-03",
-    "program_adi": "Pillar III: Science comes to town 2029",
-    "baslangic": "2026-12-08",
-    "bitis": "2027-03-11",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-05-era-03"
+    "baslik": "HORIZON-EIC-2027-DEFENCE-01",
+    "program_adi": "EIC STEP Defence",
+    "baslangic": "2026-12-01",
+    "bitis": "2027-06-01",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-defence-01"
   },
   {
-    "id": "ab-HORIZON-WIDERA-2027-05-ERA-02",
+    "id": "ab-HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP",
     "kurum": "AB",
-    "baslik": "HORIZON-WIDERA-2027-05-ERA-02",
-    "program_adi": "Pillar II: Talent ecosystems for attractive early research careers",
-    "baslangic": "2026-12-08",
-    "bitis": "2027-03-11",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-05-era-02"
+    "baslik": "HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP",
+    "program_adi": "Women Leadership Category",
+    "baslangic": "2026-09-02",
+    "bitis": "2026-12-01",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eit-2026-prize-wip-leadership"
   },
   {
-    "id": "ab-HORIZON-CL4-2027-05-DIGITAL-EMERGING-03",
+    "id": "ab-ERASMUS-SPORT-2027-SCP",
     "kurum": "AB",
-    "baslik": "HORIZON-CL4-2027-05-DIGITAL-EMERGING-03",
-    "program_adi": "Advanced integrated photonic devices for extended features and ultra-low power consumption (RIA) (Photonics Partnership)",
-    "baslangic": "2026-11-17",
-    "bitis": "2027-03-18",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-05-digital-emerging-03"
+    "baslik": "ERASMUS-SPORT-2027-SCP",
+    "program_adi": "Cooperation Partnerships",
+    "baslangic": "2026-12-17",
+    "bitis": "2027-03-09",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-scp"
   },
   {
-    "id": "ab-HORIZON-CL5-2027-06-D6-11",
+    "id": "ab-HORIZON-CL5-2027-05-D2-08",
     "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-06-D6-11",
-    "program_adi": "Enhancing Resilience and Accuracy in Positioning, Navigation, and Timing (PNT) Systems and e-conspicuity solutions",
-    "baslangic": "2027-06-03",
+    "baslik": "HORIZON-CL5-2027-05-D2-08",
+    "program_adi": "Demonstration for Long-duration Battery Energy Storage Systems (BATT4EU Partnership)",
+    "baslangic": "2027-05-05",
+    "bitis": "2027-09-15",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d2-08"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-04-Two-Stage-D2-07",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-04-Two-Stage-D2-07",
+    "program_adi": "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)",
+    "baslangic": "2026-12-15",
     "bitis": "2027-10-07",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-06-d6-11"
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-04-two-stage-d2-07"
   },
   {
-    "id": "ab-HORIZON-MSCA-2027-COFUND-01-01",
+    "id": "ab-HORIZON-CL5-2026-11-D3-04",
     "kurum": "AB",
-    "baslik": "HORIZON-MSCA-2027-COFUND-01-01",
-    "program_adi": "MSCA COFUND 2027",
-    "baslangic": "2026-12-08",
-    "bitis": "2027-04-06",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-msca-2027-cofund-01-01"
+    "baslik": "HORIZON-CL5-2026-11-D3-04",
+    "program_adi": "De-risking renewable fuel technologies through transnational pre-commercial procurement of renewable fuel industrial value chains",
+    "baslangic": "2026-08-04",
+    "bitis": "2026-12-01",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-04"
   },
   {
-    "id": "ab-HORIZON-CL5-2027-06-D6-08",
+    "id": "ab-HORIZON-CL5-2027-02-D2-06",
     "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-06-D6-08",
-    "program_adi": "Enhancing Mobility for All: affordable, reliable, and accessible multimodal transport for inclusive rural and urban connectivity – Societal Readiness pilot",
-    "baslangic": "2027-06-03",
-    "bitis": "2027-10-07",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-06-d6-08"
-  },
-  {
-    "id": "ab-HORIZON-CL4-2027-02-MAT-PROD-32-two-stage",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL4-2027-02-MAT-PROD-32-two-stage",
-    "program_adi": "Efficient energy input from renewable sources and energy management in the process industries (IA) (Processes4Planet and Innovative Advanced Materials for the EU partnerships)",
-    "baslangic": "2026-10-13",
-    "bitis": "2027-09-02",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-02-mat-prod-32-two-stage"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-02-D3-30",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-02-D3-30",
-    "program_adi": "Advancements in Direct Air Capture",
+    "baslik": "HORIZON-CL5-2027-02-D2-06",
+    "program_adi": "Sustainable and Competitive Cell Production Techniques for Lithium-ion And Sodium-ion Batteries (BATT4EU Partnership)",
     "baslangic": "2026-12-03",
     "bitis": "2027-03-31",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-30"
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d2-06"
   },
   {
-    "id": "ab-HORIZON-CL5-2027-06-D6-04",
+    "id": "ab-HORIZON-CL5-2026-11-D3-23",
     "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-06-D6-04",
-    "program_adi": "Holistic solutions for CCAM integration in critical scenarios (CCAM Partnership)",
+    "baslik": "HORIZON-CL5-2026-11-D3-23",
+    "program_adi": "Data sharing to support the training and development of AI foundation models in the energy sector",
+    "baslangic": "2026-08-04",
+    "bitis": "2026-12-01",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-23"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-07-D3-17",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-07-D3-17",
+    "program_adi": "PV based electrification of the economy: Designing & optimising PV systems supporting industrial electrification and promoting participation in electricity markets (EUPI-PV Partnership)",
+    "baslangic": "2027-08-04",
+    "bitis": "2027-12-01",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-17"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-02-D3-10",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-02-D3-10",
+    "program_adi": "Renewable Energy Valleys in Africa to increase energy security and energy access in Africa",
+    "baslangic": "2026-12-03",
+    "bitis": "2027-03-31",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-10"
+  },
+  {
+    "id": "ab-HORIZON-CL4-2027-01-MAT-PROD-62",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL4-2027-01-MAT-PROD-62",
+    "program_adi": "Fast Track to Innovation for breakthroughs in the Chemical Industry Action Plan  (Research and Innovation Action)",
+    "baslangic": "2026-10-13",
+    "bitis": "2027-02-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-62"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2026-11-D3-06",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2026-11-D3-06",
+    "program_adi": "Resource assessment for deep sedimentary and basement reservoirs",
+    "baslangic": "2026-08-04",
+    "bitis": "2026-12-01",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-06"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-07-D3-25",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-07-D3-25",
+    "program_adi": "Advanced TSO control rooms to enhance grid observability, stability and resilience",
+    "baslangic": "2027-08-04",
+    "bitis": "2027-12-01",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-25"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-06-D6-12",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-06-D6-12",
+    "program_adi": "Support for dissemination events in the field of Transport Research",
     "baslangic": "2027-06-03",
     "bitis": "2027-10-07",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-06-d6-04"
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-06-d6-12"
   },
   {
-    "id": "ab-HORIZON-CL5-2027-03-D5-16",
+    "id": "ab-ERASMUS-SPORT-2027-SSCP",
     "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-03-D5-16",
-    "program_adi": "Autonomous vessels in short sea shipping and inland waterways",
-    "baslangic": "2026-12-15",
-    "bitis": "2027-04-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-16"
+    "baslik": "ERASMUS-SPORT-2027-SSCP",
+    "program_adi": "Small-scale Partnerships",
+    "baslangic": "2026-12-17",
+    "bitis": "2027-03-09",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-sscp"
   },
   {
     "id": "ab-HORIZON-CL5-2027-05-D4-06",
@@ -298,94 +343,112 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-20"
   },
   {
-    "id": "ab-HORIZON-NEB-2027-01-REGEN-04",
+    "id": "ab-HORIZON-MSCA-2027-SE-01-01",
     "kurum": "AB",
-    "baslik": "HORIZON-NEB-2027-01-REGEN-04",
-    "program_adi": "Enabling environments for a sustainable and circular construction sector",
-    "baslangic": "2027-05-05",
-    "bitis": "2027-12-01",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2027-01-regen-04"
-  },
-  {
-    "id": "ab-HORIZON-WIDERA-2027-05-ERA-04",
-    "kurum": "AB",
-    "baslik": "HORIZON-WIDERA-2027-05-ERA-04",
-    "program_adi": "Pillar III: Promoting public engagement in R&I and scientific literacy",
-    "baslangic": "2026-12-08",
-    "bitis": "2027-03-11",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-05-era-04"
-  },
-  {
-    "id": "ab-HORIZON-WIDERA-2027-05-ERA-05",
-    "kurum": "AB",
-    "baslik": "HORIZON-WIDERA-2027-05-ERA-05",
-    "program_adi": "Pillar IV: Upgrading the EU’s independent knowledge on China's Science, Technology and Innovation system",
-    "baslangic": "2026-12-08",
-    "bitis": "2027-03-11",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-05-era-05"
-  },
-  {
-    "id": "ab-HORIZON-WIDERA-2027-05-ERA-01",
-    "kurum": "AB",
-    "baslik": "HORIZON-WIDERA-2027-05-ERA-01",
-    "program_adi": "Pillar I: Facilitating development of institutional open access policies through the retention of intellectual property rights",
-    "baslangic": "2026-12-08",
-    "bitis": "2027-03-11",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-05-era-01"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-03-D5-08",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-03-D5-08",
-    "program_adi": "Sustainable aircraft circular design and additive manufacturing, towards a climate neutral aviation",
+    "baslik": "HORIZON-MSCA-2027-SE-01-01",
+    "program_adi": "MSCA Staff Exchanges 2027",
     "baslangic": "2026-12-15",
-    "bitis": "2027-04-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-08"
+    "bitis": "2027-04-13",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-msca-2027-se-01-01"
   },
   {
-    "id": "ab-HORIZON-CL4-2027-02-DIGITAL-EMERGING-52-two-stage",
+    "id": "ab-HORIZON-CL5-2027-02-D3-07",
     "kurum": "AB",
-    "baslik": "HORIZON-CL4-2027-02-DIGITAL-EMERGING-52-two-stage",
-    "program_adi": "New approaches for Human/AI collaboration for the workforce of the future (RIA) (Made in Europe and AI, Data and Robotics partnerships)",
+    "baslik": "HORIZON-CL5-2027-02-D3-07",
+    "program_adi": "Concentrated solar thermal systems for decarbonising industrial processes",
+    "baslangic": "2026-12-03",
+    "bitis": "2027-03-31",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-07"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-02-D3-24",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-02-D3-24",
+    "program_adi": "Large scale operational validation and upscaling of state-of-the-art (Generative) AI tools and models powering a next generation digital energy system",
+    "baslangic": "2026-12-03",
+    "bitis": "2027-03-31",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-24"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2026-11-D3-05",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2026-11-D3-05",
+    "program_adi": "Demonstration of solid biofuel supply and conversion to high efficiency CHP from fully sustainable regional value chains",
+    "baslangic": "2026-08-04",
+    "bitis": "2026-12-01",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-05"
+  },
+  {
+    "id": "ab-HORIZON-CL4-2027-01-MAT-PROD-61",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL4-2027-01-MAT-PROD-61",
+    "program_adi": "Fast Track to Research and Innovation for breakthroughs in industrial technologies (Research and Innovation Action)",
     "baslangic": "2026-10-13",
-    "bitis": "2027-09-02",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-02-digital-emerging-52-two-stage"
+    "bitis": "2027-02-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-61"
   },
   {
-    "id": "ab-HORIZON-CL5-2027-03-D5-05",
+    "id": "ab-HORIZON-WIDERA-2027-04-WIDENING-01",
     "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-03-D5-05",
-    "program_adi": "Higher Voltage, Megawatt Charging System compatible, modular powertrain for Heavy Duty Vehicles (HDV) (2ZERO Partnership)",
-    "baslangic": "2026-12-15",
-    "bitis": "2027-04-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-05"
+    "baslik": "HORIZON-WIDERA-2027-04-WIDENING-01",
+    "program_adi": "Excellence Hubs",
+    "baslangic": "2026-09-02",
+    "bitis": "2027-03-04",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-04-widening-01"
   },
   {
-    "id": "ab-HORIZON-CL5-2027-06-D6-05",
+    "id": "ab-HORIZON-CL5-2027-07-D3-11",
     "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-06-D6-05",
-    "program_adi": "European CCAM knowledge hub and tools for safe and scalable deployment (CCAM Partnership)",
+    "baslik": "HORIZON-CL5-2027-07-D3-11",
+    "program_adi": "Demonstration of hydropower technologies for efficient and forward-looking refurbishment of existing hydropower plants",
+    "baslangic": "2027-08-04",
+    "bitis": "2027-12-01",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-11"
+  },
+  {
+    "id": "ab-HORIZON-HLTH-2027-03-TOOL-04",
+    "kurum": "AB",
+    "baslik": "HORIZON-HLTH-2027-03-TOOL-04",
+    "program_adi": "Virtual Human Twins (VHTs) for integrated clinical decision support in prevention and diagnosis",
     "baslangic": "2027-06-03",
-    "bitis": "2027-10-07",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-06-d6-05"
+    "bitis": "2027-09-16",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-03-tool-04"
   },
   {
-    "id": "ab-HORIZON-CL5-2027-03-D5-06",
+    "id": "ab-HORIZON-EIE-2027-01-CONNECT-01-CANCELLED",
     "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-03-D5-06",
-    "program_adi": "Fire prevention and mitigation for EVs in confined areas (2ZERO Partnership)",
-    "baslangic": "2026-12-15",
-    "bitis": "2027-04-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-06"
+    "baslik": "HORIZON-EIE-2027-01-CONNECT-01-CANCELLED",
+    "program_adi": "Startup Europe - CANCELLED",
+    "baslangic": "2027-06-01",
+    "bitis": "2027-09-15",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2027-01-connect-01-cancelled"
   },
   {
-    "id": "ab-HORIZON-CL5-2027-03-D5-17",
+    "id": "ab-HORIZON-EIE-2027-01-CONNECT-03",
     "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-03-D5-17",
-    "program_adi": "Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)",
-    "baslangic": "2026-12-15",
-    "bitis": "2027-04-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-17"
+    "baslik": "HORIZON-EIE-2027-01-CONNECT-03",
+    "program_adi": "Enhancing the involvement of philanthropic organisations in innovation ecosystems",
+    "baslangic": "2027-06-01",
+    "bitis": "2027-09-15",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2027-01-connect-03"
+  },
+  {
+    "id": "ab-DIGITAL-ECCC-2027-DEPLOY-CYBER-12-NATCH",
+    "kurum": "AB",
+    "baslik": "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-NATCH",
+    "program_adi": "National Cyber Hubs",
+    "baslangic": "2026-10-15",
+    "bitis": "2027-03-16",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-12-natch"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-07-D3-32",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-07-D3-32",
+    "program_adi": "Delivery of industrial CCUS clusters – Societal Readiness pilot",
+    "baslangic": "2027-08-04",
+    "bitis": "2027-12-01",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-32"
   },
   {
     "id": "ab-HORIZON-CL5-2027-05-D3-31",
@@ -406,31 +469,13 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-18"
   },
   {
-    "id": "ab-HORIZON-CL5-2027-07-D3-32",
+    "id": "ab-HORIZON-CL5-2027-03-D5-17",
     "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-07-D3-32",
-    "program_adi": "Delivery of industrial CCUS clusters – Societal Readiness pilot",
-    "baslangic": "2027-08-04",
-    "bitis": "2027-12-01",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-32"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-05-D4-09",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-05-D4-09",
-    "program_adi": "Demonstration of industrial excess/waste heat conversion to mechanical or electrical power",
-    "baslangic": "2027-05-05",
-    "bitis": "2027-09-15",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-09"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-03-D5-03",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-03-D5-03",
-    "program_adi": "Data-driven circular economy for e-mobility ecosystem (2ZERO Partnership)",
+    "baslik": "HORIZON-CL5-2027-03-D5-17",
+    "program_adi": "Innovative Solutions for mitigating the environmental impact of waterborne transport in marine and aquatic Ecosystems (ZEWT Partnership)",
     "baslangic": "2026-12-15",
     "bitis": "2027-04-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-03"
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-17"
   },
   {
     "id": "ab-HORIZON-CL5-2027-05-D4-07",
@@ -442,67 +487,130 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-07"
   },
   {
-    "id": "ab-HORIZON-CL5-2027-02-D3-10",
+    "id": "ab-HORIZON-CL5-2027-06-D6-04",
     "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-02-D3-10",
-    "program_adi": "Renewable Energy Valleys in Africa to increase energy security and energy access in Africa",
-    "baslangic": "2026-12-03",
-    "bitis": "2027-03-31",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-10"
+    "baslik": "HORIZON-CL5-2027-06-D6-04",
+    "program_adi": "Holistic solutions for CCAM integration in critical scenarios (CCAM Partnership)",
+    "baslangic": "2027-06-03",
+    "bitis": "2027-10-07",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-06-d6-04"
   },
   {
-    "id": "ab-HORIZON-CL5-2027-05-D2-08",
+    "id": "ab-HORIZON-EIC-2026-PRIZE-WIP",
     "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-05-D2-08",
-    "program_adi": "Demonstration for Long-duration Battery Energy Storage Systems (BATT4EU Partnership)",
+    "baslik": "HORIZON-EIC-2026-PRIZE-WIP",
+    "program_adi": "The European Prize for Women Innovators",
+    "baslangic": "2026-09-02",
+    "bitis": "2026-12-01",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2026-prize-wip"
+  },
+  {
+    "id": "ab-HORIZON-MSCA-2027-COFUND-01-01",
+    "kurum": "AB",
+    "baslik": "HORIZON-MSCA-2027-COFUND-01-01",
+    "program_adi": "MSCA COFUND 2027",
+    "baslangic": "2026-12-08",
+    "bitis": "2027-04-06",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-msca-2027-cofund-01-01"
+  },
+  {
+    "id": "ab-HORIZON-CL4-2027-02-DIGITAL-EMERGING-52-two-stage",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL4-2027-02-DIGITAL-EMERGING-52-two-stage",
+    "program_adi": "New approaches for Human/AI collaboration for the workforce of the future (RIA) (Made in Europe and AI, Data and Robotics partnerships)",
+    "baslangic": "2026-10-13",
+    "bitis": "2027-09-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-02-digital-emerging-52-two-stage"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-03-D5-05",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-03-D5-05",
+    "program_adi": "Higher Voltage, Megawatt Charging System compatible, modular powertrain for Heavy Duty Vehicles (HDV) (2ZERO Partnership)",
+    "baslangic": "2026-12-15",
+    "bitis": "2027-04-14",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-05"
+  },
+  {
+    "id": "ab-HORIZON-CL4-2027-02-MAT-PROD-32-two-stage",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL4-2027-02-MAT-PROD-32-two-stage",
+    "program_adi": "Efficient energy input from renewable sources and energy management in the process industries (IA) (Processes4Planet and Innovative Advanced Materials for the EU partnerships)",
+    "baslangic": "2026-10-13",
+    "bitis": "2027-09-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-02-mat-prod-32-two-stage"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-02-D3-30",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-02-D3-30",
+    "program_adi": "Advancements in Direct Air Capture",
+    "baslangic": "2026-12-03",
+    "bitis": "2027-03-31",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-30"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-03-D5-03",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-03-D5-03",
+    "program_adi": "Data-driven circular economy for e-mobility ecosystem (2ZERO Partnership)",
+    "baslangic": "2026-12-15",
+    "bitis": "2027-04-14",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-03"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-05-D4-09",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-05-D4-09",
+    "program_adi": "Demonstration of industrial excess/waste heat conversion to mechanical or electrical power",
     "baslangic": "2027-05-05",
     "bitis": "2027-09-15",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d2-08"
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-09"
   },
   {
-    "id": "ab-HORIZON-EIE-2027-01-CONNECT-02",
+    "id": "ab-HORIZON-CL5-2027-03-D5-16",
     "kurum": "AB",
-    "baslik": "HORIZON-EIE-2027-01-CONNECT-02",
-    "program_adi": "Reinforcing synergies between experimentation spaces and innovation procurement",
-    "baslangic": "2027-06-01",
-    "bitis": "2027-09-15",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2027-01-connect-02"
+    "baslik": "HORIZON-CL5-2027-03-D5-16",
+    "program_adi": "Autonomous vessels in short sea shipping and inland waterways",
+    "baslangic": "2026-12-15",
+    "bitis": "2027-04-14",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-16"
   },
   {
-    "id": "ab-HORIZON-CL5-2027-02-D3-08",
+    "id": "ab-HORIZON-CL5-2027-07-D3-28",
     "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-02-D3-08",
-    "program_adi": "Co-funding Strategic Energy Technology (SET) Plan renewable fuel value chains at EU, national, regional, and local level",
+    "baslik": "HORIZON-CL5-2027-07-D3-28",
+    "program_adi": "Community of practice - Data-Driven Decision-Making in Energy",
+    "baslangic": "2027-08-04",
+    "bitis": "2027-12-01",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-28"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-02-D3-15",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-02-D3-15",
+    "program_adi": "Production technologies for solar photovoltaics beyond the state-of-the-art (EUPI-PV Partnership)",
     "baslangic": "2026-12-03",
     "bitis": "2027-03-31",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-08"
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-15"
   },
   {
-    "id": "ab-DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH",
+    "id": "ab-HORIZON-CL5-2027-07-D3-26",
     "kurum": "AB",
-    "baslik": "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH",
-    "program_adi": "Cross-border Cyber Hubs",
-    "baslangic": "2026-10-15",
-    "bitis": "2027-03-16",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-12-cbch"
+    "baslik": "HORIZON-CL5-2027-07-D3-26",
+    "program_adi": "Advanced Distribution Management Systems (ADSM) for more efficient and flexible distribution grids",
+    "baslangic": "2027-08-04",
+    "bitis": "2027-12-01",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-26"
   },
   {
-    "id": "ab-HORIZON-CL5-2027-03-D5-15",
+    "id": "ab-HORIZON-CL5-2026-11-D3-14",
     "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-03-D5-15",
-    "program_adi": "Prospective evaluation of nuclear power potential for shipping (ZEWT Partnership)",
-    "baslangic": "2026-12-15",
-    "bitis": "2027-04-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-15"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-03-D5-04",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-03-D5-04",
-    "program_adi": "Demonstration of zero emission coaches and buses in long distance operations (2ZERO Partnership)",
-    "baslangic": "2026-12-15",
-    "bitis": "2027-04-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-04"
+    "baslik": "HORIZON-CL5-2026-11-D3-14",
+    "program_adi": "Improved system design for innovative PV applications (EUPI-PV Partnership)",
+    "baslangic": "2026-08-04",
+    "bitis": "2026-12-01",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-14"
   },
   {
     "id": "ab-HORIZON-CL5-2027-07-D3-16",
@@ -523,193 +631,121 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-27"
   },
   {
-    "id": "ab-HORIZON-CL5-2027-02-D3-24",
+    "id": "ab-HORIZON-CL4-2027-05-DIGITAL-EMERGING-03",
     "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-02-D3-24",
-    "program_adi": "Large scale operational validation and upscaling of state-of-the-art (Generative) AI tools and models powering a next generation digital energy system",
-    "baslangic": "2026-12-03",
-    "bitis": "2027-03-31",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-24"
+    "baslik": "HORIZON-CL4-2027-05-DIGITAL-EMERGING-03",
+    "program_adi": "Advanced integrated photonic devices for extended features and ultra-low power consumption (RIA) (Photonics Partnership)",
+    "baslangic": "2026-11-17",
+    "bitis": "2027-03-18",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-05-digital-emerging-03"
   },
   {
-    "id": "ab-HORIZON-CL5-2026-11-D3-23",
+    "id": "ab-HORIZON-CL5-2027-06-D6-11",
     "kurum": "AB",
-    "baslik": "HORIZON-CL5-2026-11-D3-23",
-    "program_adi": "Data sharing to support the training and development of AI foundation models in the energy sector",
-    "baslangic": "2026-08-04",
-    "bitis": "2026-12-01",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-23"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-07-D3-25",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-07-D3-25",
-    "program_adi": "Advanced TSO control rooms to enhance grid observability, stability and resilience",
-    "baslangic": "2027-08-04",
-    "bitis": "2027-12-01",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-25"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2026-11-D3-06",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2026-11-D3-06",
-    "program_adi": "Resource assessment for deep sedimentary and basement reservoirs",
-    "baslangic": "2026-08-04",
-    "bitis": "2026-12-01",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-06"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-02-D2-06",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-02-D2-06",
-    "program_adi": "Sustainable and Competitive Cell Production Techniques for Lithium-ion And Sodium-ion Batteries (BATT4EU Partnership)",
-    "baslangic": "2026-12-03",
-    "bitis": "2027-03-31",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d2-06"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-07-D3-28",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-07-D3-28",
-    "program_adi": "Community of practice - Data-Driven Decision-Making in Energy",
-    "baslangic": "2027-08-04",
-    "bitis": "2027-12-01",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-28"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-05-D4-05",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-05-D4-05",
-    "program_adi": "On-site robotic and automated techniques for building renovation and new construction",
-    "baslangic": "2027-05-05",
-    "bitis": "2027-09-15",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d4-05"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2026-11-D3-14",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2026-11-D3-14",
-    "program_adi": "Improved system design for innovative PV applications (EUPI-PV Partnership)",
-    "baslangic": "2026-08-04",
-    "bitis": "2026-12-01",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-14"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-07-D3-26",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-07-D3-26",
-    "program_adi": "Advanced Distribution Management Systems (ADSM) for more efficient and flexible distribution grids",
-    "baslangic": "2027-08-04",
-    "bitis": "2027-12-01",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-26"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-02-D3-15",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-02-D3-15",
-    "program_adi": "Production technologies for solar photovoltaics beyond the state-of-the-art (EUPI-PV Partnership)",
-    "baslangic": "2026-12-03",
-    "bitis": "2027-03-31",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-15"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-07-D3-17",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-07-D3-17",
-    "program_adi": "PV based electrification of the economy: Designing & optimising PV systems supporting industrial electrification and promoting participation in electricity markets (EUPI-PV Partnership)",
-    "baslangic": "2027-08-04",
-    "bitis": "2027-12-01",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-17"
-  },
-  {
-    "id": "ab-HORIZON-EIC-2027-DEFENCE-01",
-    "kurum": "AB",
-    "baslik": "HORIZON-EIC-2027-DEFENCE-01",
-    "program_adi": "EIC STEP Defence",
-    "baslangic": "2026-12-01",
-    "bitis": "2027-06-01",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-defence-01"
-  },
-  {
-    "id": "ab-HORIZON-EIC-2026-PRIZE-WIP",
-    "kurum": "AB",
-    "baslik": "HORIZON-EIC-2026-PRIZE-WIP",
-    "program_adi": "The European Prize for Women Innovators",
-    "baslangic": "2026-09-02",
-    "bitis": "2026-12-01",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2026-prize-wip"
-  },
-  {
-    "id": "ab-HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP",
-    "kurum": "AB",
-    "baslik": "HORIZON-EIT-2026-PRIZE-WIP-LEADERSHIP",
-    "program_adi": "Women Leadership Category",
-    "baslangic": "2026-09-02",
-    "bitis": "2026-12-01",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eit-2026-prize-wip-leadership"
-  },
-  {
-    "id": "ab-ERASMUS-SPORT-2027-SSCP",
-    "kurum": "AB",
-    "baslik": "ERASMUS-SPORT-2027-SSCP",
-    "program_adi": "Small-scale Partnerships",
-    "baslangic": "2026-12-17",
-    "bitis": "2027-03-09",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-sscp"
-  },
-  {
-    "id": "ab-ERASMUS-SPORT-2027-SCP",
-    "kurum": "AB",
-    "baslik": "ERASMUS-SPORT-2027-SCP",
-    "program_adi": "Cooperation Partnerships",
-    "baslangic": "2026-12-17",
-    "bitis": "2027-03-09",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-scp"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-02-D3-07",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-02-D3-07",
-    "program_adi": "Concentrated solar thermal systems for decarbonising industrial processes",
-    "baslangic": "2026-12-03",
-    "bitis": "2027-03-31",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-07"
-  },
-  {
-    "id": "ab-HORIZON-MSCA-2027-SE-01-01",
-    "kurum": "AB",
-    "baslik": "HORIZON-MSCA-2027-SE-01-01",
-    "program_adi": "MSCA Staff Exchanges 2027",
-    "baslangic": "2026-12-15",
-    "bitis": "2027-04-13",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-msca-2027-se-01-01"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-07-D3-11",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-07-D3-11",
-    "program_adi": "Demonstration of hydropower technologies for efficient and forward-looking refurbishment of existing hydropower plants",
-    "baslangic": "2027-08-04",
-    "bitis": "2027-12-01",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-11"
-  },
-  {
-    "id": "ab-HORIZON-WIDERA-2027-04-WIDENING-01",
-    "kurum": "AB",
-    "baslik": "HORIZON-WIDERA-2027-04-WIDENING-01",
-    "program_adi": "Excellence Hubs",
-    "baslangic": "2026-09-02",
-    "bitis": "2027-03-04",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-04-widening-01"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-06-D6-12",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-06-D6-12",
-    "program_adi": "Support for dissemination events in the field of Transport Research",
+    "baslik": "HORIZON-CL5-2027-06-D6-11",
+    "program_adi": "Enhancing Resilience and Accuracy in Positioning, Navigation, and Timing (PNT) Systems and e-conspicuity solutions",
     "baslangic": "2027-06-03",
     "bitis": "2027-10-07",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-06-d6-12"
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-06-d6-11"
+  },
+  {
+    "id": "ab-HORIZON-WIDERA-2027-05-ERA-03",
+    "kurum": "AB",
+    "baslik": "HORIZON-WIDERA-2027-05-ERA-03",
+    "program_adi": "Pillar III: Science comes to town 2029",
+    "baslangic": "2026-12-08",
+    "bitis": "2027-03-11",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-05-era-03"
+  },
+  {
+    "id": "ab-HORIZON-WIDERA-2027-05-ERA-02",
+    "kurum": "AB",
+    "baslik": "HORIZON-WIDERA-2027-05-ERA-02",
+    "program_adi": "Pillar II: Talent ecosystems for attractive early research careers",
+    "baslangic": "2026-12-08",
+    "bitis": "2027-03-11",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-05-era-02"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-03-D5-08",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-03-D5-08",
+    "program_adi": "Sustainable aircraft circular design and additive manufacturing, towards a climate neutral aviation",
+    "baslangic": "2026-12-15",
+    "bitis": "2027-04-14",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-08"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-06-D6-08",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-06-D6-08",
+    "program_adi": "Enhancing Mobility for All: affordable, reliable, and accessible multimodal transport for inclusive rural and urban connectivity – Societal Readiness pilot",
+    "baslangic": "2027-06-03",
+    "bitis": "2027-10-07",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-06-d6-08"
+  },
+  {
+    "id": "ab-DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH",
+    "kurum": "AB",
+    "baslik": "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-CBCH",
+    "program_adi": "Cross-border Cyber Hubs",
+    "baslangic": "2026-10-15",
+    "bitis": "2027-03-16",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-12-cbch"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-02-D3-08",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-02-D3-08",
+    "program_adi": "Co-funding Strategic Energy Technology (SET) Plan renewable fuel value chains at EU, national, regional, and local level",
+    "baslangic": "2026-12-03",
+    "bitis": "2027-03-31",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-08"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-02-D3-09",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-02-D3-09",
+    "program_adi": "Innovative technologies and solutions to improve wave and tidal energy systems",
+    "baslangic": "2026-12-03",
+    "bitis": "2027-03-31",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-09"
+  },
+  {
+    "id": "ab-HORIZON-EIE-2027-01-CONNECT-02",
+    "kurum": "AB",
+    "baslik": "HORIZON-EIE-2027-01-CONNECT-02",
+    "program_adi": "Reinforcing synergies between experimentation spaces and innovation procurement",
+    "baslangic": "2027-06-01",
+    "bitis": "2027-09-15",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2027-01-connect-02"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-04-Two-Stage-D5-09",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-04-Two-Stage-D5-09",
+    "program_adi": "Noise reduction breakthroughs for new ultraefficient aircraft",
+    "baslangic": "2026-12-15",
+    "bitis": "2027-10-07",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-04-two-stage-d5-09"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-03-D5-14",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-03-D5-14",
+    "program_adi": "Onboard renewable energy solutions and energy saving measures to reduce the fuel consumption of ships by at least 55% (ZEWT Partnership)",
+    "baslangic": "2026-12-15",
+    "bitis": "2027-04-14",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-14"
+  },
+  {
+    "id": "ab-HORIZON-CL5-2027-02-D2-05",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-02-D2-05",
+    "program_adi": "Improvement of Adaptability, Flexibility and Efficiency of Existing Recycling Processes (BATT4EU Partnership)",
+    "baslangic": "2026-12-03",
+    "bitis": "2027-03-31",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d2-05"
   },
   {
     "id": "ab-HORIZON-HLTH-2027-03-TOOL-02",
@@ -730,130 +766,31 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-03-tool-08"
   },
   {
-    "id": "ab-HORIZON-CL5-2027-04-Two-Stage-D5-09",
+    "id": "ab-HORIZON-NATURE-2027-03-01",
     "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-04-Two-Stage-D5-09",
-    "program_adi": "Noise reduction breakthroughs for new ultraefficient aircraft",
-    "baslangic": "2026-12-15",
-    "bitis": "2027-10-07",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-04-two-stage-d5-09"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-02-D2-05",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-02-D2-05",
-    "program_adi": "Improvement of Adaptability, Flexibility and Efficiency of Existing Recycling Processes (BATT4EU Partnership)",
-    "baslangic": "2026-12-03",
-    "bitis": "2027-03-31",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d2-05"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-03-D5-14",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-03-D5-14",
-    "program_adi": "Onboard renewable energy solutions and energy saving measures to reduce the fuel consumption of ships by at least 55% (ZEWT Partnership)",
-    "baslangic": "2026-12-15",
-    "bitis": "2027-04-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-14"
-  },
-  {
-    "id": "ab-HORIZON-CL4-2027-01-MAT-PROD-61",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL4-2027-01-MAT-PROD-61",
-    "program_adi": "Fast Track to Research and Innovation for breakthroughs in industrial technologies (Research and Innovation Action)",
-    "baslangic": "2026-10-13",
-    "bitis": "2027-02-02",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-61"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2026-11-D3-04",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2026-11-D3-04",
-    "program_adi": "De-risking renewable fuel technologies through transnational pre-commercial procurement of renewable fuel industrial value chains",
-    "baslangic": "2026-08-04",
-    "bitis": "2026-12-01",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-04"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2026-11-D3-05",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2026-11-D3-05",
-    "program_adi": "Demonstration of solid biofuel supply and conversion to high efficiency CHP from fully sustainable regional value chains",
-    "baslangic": "2026-08-04",
-    "bitis": "2026-12-01",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-05"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-02-D3-09",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-02-D3-09",
-    "program_adi": "Innovative technologies and solutions to improve wave and tidal energy systems",
-    "baslangic": "2026-12-03",
-    "bitis": "2027-03-31",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-09"
-  },
-  {
-    "id": "ab-HORIZON-EIE-2027-01-CONNECT-01-CANCELLED",
-    "kurum": "AB",
-    "baslik": "HORIZON-EIE-2027-01-CONNECT-01-CANCELLED",
-    "program_adi": "Startup Europe - CANCELLED",
-    "baslangic": "2027-06-01",
-    "bitis": "2027-09-15",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2027-01-connect-01-cancelled"
-  },
-  {
-    "id": "ab-HORIZON-HLTH-2027-03-TOOL-04",
-    "kurum": "AB",
-    "baslik": "HORIZON-HLTH-2027-03-TOOL-04",
-    "program_adi": "Virtual Human Twins (VHTs) for integrated clinical decision support in prevention and diagnosis",
+    "baslik": "HORIZON-NATURE-2027-03-01",
+    "program_adi": "Advancing interdisciplinary, data-driven research at the biodiversity- health interface under a One Health approach",
     "baslangic": "2027-06-03",
     "bitis": "2027-09-16",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-03-tool-04"
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-03-01"
   },
   {
-    "id": "ab-HORIZON-EIE-2027-01-CONNECT-03",
+    "id": "ab-HORIZON-NEB-2026-01-BUSINESS-02",
     "kurum": "AB",
-    "baslik": "HORIZON-EIE-2027-01-CONNECT-03",
-    "program_adi": "Enhancing the involvement of philanthropic organisations in innovation ecosystems",
-    "baslangic": "2027-06-01",
-    "bitis": "2027-09-15",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2027-01-connect-03"
+    "baslik": "HORIZON-NEB-2026-01-BUSINESS-02",
+    "program_adi": "Understanding capital market dynamics for increased investment in New European Bauhaus projects in neighbourhoods",
+    "baslangic": "2026-05-05",
+    "bitis": "2026-12-01",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2026-01-business-02"
   },
   {
-    "id": "ab-HORIZON-CL5-2027-04-Two-Stage-D2-07",
+    "id": "ab-HORIZON-WIDERA-2027-03-WIDENING-01",
     "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-04-Two-Stage-D2-07",
-    "program_adi": "Novel approaches towards next-generation battery concepts, leveraging the enabling role of innovative advanced materials (BATT4EU and IAM4EU Partnerships)",
-    "baslangic": "2026-12-15",
-    "bitis": "2027-10-07",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-04-two-stage-d2-07"
-  },
-  {
-    "id": "ab-HORIZON-CL4-2027-01-MAT-PROD-62",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL4-2027-01-MAT-PROD-62",
-    "program_adi": "Fast Track to Innovation for breakthroughs in the Chemical Industry Action Plan  (Research and Innovation Action)",
-    "baslangic": "2026-10-13",
-    "bitis": "2027-02-02",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-62"
-  },
-  {
-    "id": "ab-DIGITAL-ECCC-2027-DEPLOY-CYBER-12-NATCH",
-    "kurum": "AB",
-    "baslik": "DIGITAL-ECCC-2027-DEPLOY-CYBER-12-NATCH",
-    "program_adi": "National Cyber Hubs",
-    "baslangic": "2026-10-15",
-    "bitis": "2027-03-16",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-12-natch"
-  },
-  {
-    "id": "ab-DIGITAL-JU-CHIPS-2026-SG-JAPAN",
-    "kurum": "AB",
-    "baslik": "DIGITAL-JU-CHIPS-2026-SG-JAPAN",
-    "program_adi": "International collaboration EU and Japan on semiconductors",
-    "baslangic": "2026-07-07",
-    "bitis": "2026-12-08",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-ju-chips-2026-sg-japan"
+    "baslik": "HORIZON-WIDERA-2027-03-WIDENING-01",
+    "program_adi": "ERA Fellowships",
+    "baslangic": "2027-04-07",
+    "bitis": "2027-09-08",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-03-widening-01"
   },
   {
     "id": "ab-DIGITAL-JU-CHIPS-2026-AI-GFP",
@@ -872,6 +809,33 @@
     "baslangic": "2026-07-07",
     "bitis": "2026-12-01",
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-ju-chips-2026-ai1-sg"
+  },
+  {
+    "id": "ab-DIGITAL-JU-CHIPS-2026-SG-JAPAN",
+    "kurum": "AB",
+    "baslik": "DIGITAL-JU-CHIPS-2026-SG-JAPAN",
+    "program_adi": "International collaboration EU and Japan on semiconductors",
+    "baslangic": "2026-07-07",
+    "bitis": "2026-12-08",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-ju-chips-2026-sg-japan"
+  },
+  {
+    "id": "ab-ERASMUS-EDU-2027-PEX-COVE-TOP1",
+    "kurum": "AB",
+    "baslik": "ERASMUS-EDU-2027-PEX-COVE-TOP1",
+    "program_adi": "Centres of Vocational Excellence",
+    "baslangic": "2027-06-08",
+    "bitis": "2027-09-16",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pex-cove-top1"
+  },
+  {
+    "id": "ab-HORIZON-CL6-2027-02-CLIMATE-03",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL6-2027-02-CLIMATE-03",
+    "program_adi": "Carbon farming innovation and scale-up",
+    "baslangic": "2027-04-20",
+    "bitis": "2027-09-23",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-climate-03"
   },
   {
     "id": "ab-HORIZON-CL2-2027-01-TRANSFO-06",
@@ -1117,15 +1081,6 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eie-2027-02-connect-01"
   },
   {
-    "id": "ab-HORIZON-BRIDGING-2027-05-01",
-    "kurum": "AB",
-    "baslik": "HORIZON-BRIDGING-2027-05-01",
-    "program_adi": "Skills for innovative SMEs",
-    "baslangic": "2026-12-01",
-    "bitis": "2027-03-03",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-05-01"
-  },
-  {
     "id": "ab-HORIZON-NEB-2026-01-PARTICIPATION-03",
     "kurum": "AB",
     "baslik": "HORIZON-NEB-2026-01-PARTICIPATION-03",
@@ -1133,15 +1088,6 @@
     "baslangic": "2026-05-05",
     "bitis": "2026-12-01",
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2026-01-participation-03"
-  },
-  {
-    "id": "ab-HORIZON-NATURE-2027-03-01",
-    "kurum": "AB",
-    "baslik": "HORIZON-NATURE-2027-03-01",
-    "program_adi": "Advancing interdisciplinary, data-driven research at the biodiversity- health interface under a One Health approach",
-    "baslangic": "2027-06-03",
-    "bitis": "2027-09-16",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-03-01"
   },
   {
     "id": "ab-HORIZON-CL3-2027-01-SSRI-01",
@@ -1441,15 +1387,6 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-02"
   },
   {
-    "id": "ab-ERASMUS-EDU-2027-PEX-COVE-TOP1",
-    "kurum": "AB",
-    "baslik": "ERASMUS-EDU-2027-PEX-COVE-TOP1",
-    "program_adi": "Centres of Vocational Excellence",
-    "baslangic": "2027-06-08",
-    "bitis": "2027-09-16",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pex-cove-top1"
-  },
-  {
     "id": "ab-HORIZON-CL6-2027-02-CLIMATE-04",
     "kurum": "AB",
     "baslik": "HORIZON-CL6-2027-02-CLIMATE-04",
@@ -1531,15 +1468,6 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2027-01-business-03"
   },
   {
-    "id": "ab-HORIZON-CL6-2027-02-CLIMATE-03",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL6-2027-02-CLIMATE-03",
-    "program_adi": "Carbon farming innovation and scale-up",
-    "baslangic": "2027-04-20",
-    "bitis": "2027-09-23",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-climate-03"
-  },
-  {
     "id": "ab-HORIZON-CL6-2027-02-CLIMATE-02",
     "kurum": "AB",
     "baslik": "HORIZON-CL6-2027-02-CLIMATE-02",
@@ -1601,24 +1529,6 @@
     "baslangic": "2027-04-20",
     "bitis": "2027-09-23",
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-05"
-  },
-  {
-    "id": "ab-HORIZON-NEB-2026-01-BUSINESS-02",
-    "kurum": "AB",
-    "baslik": "HORIZON-NEB-2026-01-BUSINESS-02",
-    "program_adi": "Understanding capital market dynamics for increased investment in New European Bauhaus projects in neighbourhoods",
-    "baslangic": "2026-05-05",
-    "bitis": "2026-12-01",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-neb-2026-01-business-02"
-  },
-  {
-    "id": "ab-HORIZON-WIDERA-2027-03-WIDENING-01",
-    "kurum": "AB",
-    "baslik": "HORIZON-WIDERA-2027-03-WIDENING-01",
-    "program_adi": "ERA Fellowships",
-    "baslangic": "2027-04-07",
-    "bitis": "2027-09-08",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-03-widening-01"
   },
   {
     "id": "ab-HORIZON-NEB-2026-01-BUSINESS-01",
@@ -2278,310 +2188,328 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-01-02"
   },
   {
-    "id": "ab-HORIZON-HLTH-2027-02-DISEASE-01-two-stage",
+    "id": "ab-ERASMUS-EDU-2027-CB-VET-WB",
     "kurum": "AB",
-    "baslik": "HORIZON-HLTH-2027-02-DISEASE-01-two-stage",
-    "program_adi": "Innovative healthcare interventions for non-communicable diseases",
-    "baslangic": "2026-10-29",
+    "baslik": "ERASMUS-EDU-2027-CB-VET-WB",
+    "program_adi": "Capacity building in VET in Western Balkans",
+    "baslangic": "2027-02-09",
+    "bitis": "2027-05-12",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cb-vet-wb"
+  },
+  {
+    "id": "ab-ERASMUS-EDU-2027-CB-VET-SMC",
+    "kurum": "AB",
+    "baslik": "ERASMUS-EDU-2027-CB-VET-SMC",
+    "program_adi": "Capacity building in VET in South Mediterranean Countries",
+    "baslangic": "2027-02-09",
+    "bitis": "2027-05-12",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cb-vet-smc"
+  },
+  {
+    "id": "ab-ERASMUS-EDU-2027-CB-VET-LA",
+    "kurum": "AB",
+    "baslik": "ERASMUS-EDU-2027-CB-VET-LA",
+    "program_adi": "Capacity building in VET in Latin America",
+    "baslangic": "2027-02-09",
+    "bitis": "2027-05-12",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cb-vet-la"
+  },
+  {
+    "id": "ab-ERASMUS-EDU-2027-CB-VET-SSA",
+    "kurum": "AB",
+    "baslik": "ERASMUS-EDU-2027-CB-VET-SSA",
+    "program_adi": "Capacity building in VET in Sub-Saharan Africa",
+    "baslangic": "2027-02-09",
+    "bitis": "2027-05-12",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cb-vet-ssa"
+  },
+  {
+    "id": "ab-ERASMUS-EDU-2027-CB-VET-NE",
+    "kurum": "AB",
+    "baslik": "ERASMUS-EDU-2027-CB-VET-NE",
+    "program_adi": "Capacity building in VET in Neighborhood East",
+    "baslangic": "2027-02-09",
+    "bitis": "2027-05-12",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cb-vet-ne"
+  },
+  {
+    "id": "ab-ERASMUS-JMO-2027-NETWORKS-HEI-NON-EU-CANADA",
+    "kurum": "AB",
+    "baslik": "ERASMUS-JMO-2027-NETWORKS-HEI-NON-EU-CANADA",
+    "program_adi": "Jean Monnet Network on external policy: EU-Canada",
+    "baslangic": "2026-11-26",
+    "bitis": "2027-02-03",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-networks-hei-non-eu-canada"
+  },
+  {
+    "id": "ab-ERASMUS-JMO-2027-HEI-TCH-RSCH-MODULE",
+    "kurum": "AB",
+    "baslik": "ERASMUS-JMO-2027-HEI-TCH-RSCH-MODULE",
+    "program_adi": "ERASMUS-JMO-2027-MODULE",
+    "baslangic": "2026-11-26",
+    "bitis": "2027-02-03",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-hei-tch-rsch-module"
+  },
+  {
+    "id": "ab-ERASMUS-JMO-2027-OFET-TT",
+    "kurum": "AB",
+    "baslik": "ERASMUS-JMO-2027-OFET-TT",
+    "program_adi": "Jean Monnet Actions for other fields of Education and Training: Teacher Training",
+    "baslangic": "2026-11-26",
+    "bitis": "2027-02-03",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-ofet-tt"
+  },
+  {
+    "id": "ab-ERASMUS-JMO-2027-NETWORKS-HEI-NON-EU-UA-MLD",
+    "kurum": "AB",
+    "baslik": "ERASMUS-JMO-2027-NETWORKS-HEI-NON-EU-UA-MLD",
+    "program_adi": "Jean Monnet Network on external policy: EU-Ukraine-Moldova",
+    "baslangic": "2026-11-26",
+    "bitis": "2027-02-03",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-networks-hei-non-eu-ua-mld"
+  },
+  {
+    "id": "ab-ERASMUS-JMO-2027-NETWORKS-SCHOOLS",
+    "kurum": "AB",
+    "baslik": "ERASMUS-JMO-2027-NETWORKS-SCHOOLS",
+    "program_adi": "Jean Monnet Networks in other fields of education and training",
+    "baslangic": "2026-11-26",
+    "bitis": "2027-02-03",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-networks-schools"
+  },
+  {
+    "id": "ab-ERASMUS-JMO-2027-HEI-TCH-RSCH-CoE",
+    "kurum": "AB",
+    "baslik": "ERASMUS-JMO-2027-HEI-TCH-RSCH-CoE",
+    "program_adi": "ERASMUS-JMO-2027-CoE",
+    "baslangic": "2026-11-26",
+    "bitis": "2027-02-03",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-hei-tch-rsch-coe"
+  },
+  {
+    "id": "ab-ERASMUS-EDU-2027-PCOOP-ENGO",
+    "kurum": "AB",
+    "baslik": "ERASMUS-EDU-2027-PCOOP-ENGO",
+    "program_adi": "Partnerships for Cooperation - Cooperation Partnerships in the field of education and training submitted by European NGOs",
+    "baslangic": "2026-12-02",
+    "bitis": "2027-03-09",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pcoop-engo"
+  },
+  {
+    "id": "ab-ERASMUS-JMO-2027-NETWORKS-HEI-EU-DIG-ECO",
+    "kurum": "AB",
+    "baslik": "ERASMUS-JMO-2027-NETWORKS-HEI-EU-DIG-ECO",
+    "program_adi": "Jean Monnet Networks on internal policy: Strategic autonomy of the European political area – digital and economic independence",
+    "baslangic": "2026-11-26",
+    "bitis": "2027-02-03",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-networks-hei-eu-dig-eco"
+  },
+  {
+    "id": "ab-ERASMUS-JMO-2027-HEI-TCH-RSCH-CHAIR",
+    "kurum": "AB",
+    "baslik": "ERASMUS-JMO-2027-HEI-TCH-RSCH-CHAIR",
+    "program_adi": "ERASMUS-JMO-2027-CHAIR",
+    "baslangic": "2026-11-26",
+    "bitis": "2027-02-03",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-hei-tch-rsch-chair"
+  },
+  {
+    "id": "ab-ERASMUS-JMO-2027-NETWORKS-HEI-EU-EDU-CUL",
+    "kurum": "AB",
+    "baslik": "ERASMUS-JMO-2027-NETWORKS-HEI-EU-EDU-CUL",
+    "program_adi": "Jean Monnet Network on internal policy: The role of education and culture for integration and cooperation in Europe",
+    "baslangic": "2026-11-26",
+    "bitis": "2027-02-03",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-networks-hei-eu-edu-cul"
+  },
+  {
+    "id": "ab-ERASMUS-EDU-2027-CB-VET-CA",
+    "kurum": "AB",
+    "baslik": "ERASMUS-EDU-2027-CB-VET-CA",
+    "program_adi": "Capacity building in VET in Caribbean",
+    "baslangic": "2027-02-09",
+    "bitis": "2027-05-12",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cb-vet-ca"
+  },
+  {
+    "id": "ab-HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
+    "kurum": "AB",
+    "baslik": "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
+    "program_adi": "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
+    "baslangic": "2026-11-25",
     "bitis": "2027-09-16",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-disease-01-two-stage"
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-pathfinderopen-two-stage"
   },
   {
-    "id": "ab-HORIZON-EURATOM-2027-01-01",
+    "id": "ab-HORIZON-JU-EUROHPC-2026-QML-07-01",
     "kurum": "AB",
-    "baslik": "HORIZON-EURATOM-2027-01-01",
-    "program_adi": "Key enabling technologies for fusion power plants (European Partnership on Fusion Energy)",
-    "baslangic": "2026-09-15",
-    "bitis": "2027-03-04",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-euratom-2027-01-01"
-  },
-  {
-    "id": "ab-HORIZON-MISS-2027-06-SOIL-CANCER",
-    "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-06-SOIL-CANCER",
-    "program_adi": "Living labs to monitor and mitigate carcinogenic substances in and originating from soils: Evaluating their effects on human cancer risks",
-    "baslangic": "2027-02-04",
-    "bitis": "2027-09-21",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-06-soil-cancer"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-02-D3-33",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-02-D3-33",
-    "program_adi": "Support to the SET Plan stakeholders’ groups in geothermal energy",
-    "baslangic": "2026-12-03",
-    "bitis": "2027-03-31",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-33"
-  },
-  {
-    "id": "ab-HORIZON-HLTH-2027-01-ENVHLTH-MISSCLIMA-03",
-    "kurum": "AB",
-    "baslik": "HORIZON-HLTH-2027-01-ENVHLTH-MISSCLIMA-03",
-    "program_adi": "Tools and technologies to support health adaptation to climate change",
-    "baslangic": "2026-10-29",
-    "bitis": "2027-02-17",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-envhlth-missclima-03"
-  },
-  {
-    "id": "ab-HORIZON-MISS-2027-03-OCEAN-04",
-    "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-03-OCEAN-04",
-    "program_adi": "Towards community-driven business models: coastal and freshwaters sustainable tourism",
-    "baslangic": "2027-02-09",
-    "bitis": "2027-09-21",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-03-ocean-04"
-  },
-  {
-    "id": "ab-HORIZON-MISS-2027-03-OCEAN-05",
-    "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-03-OCEAN-05",
-    "program_adi": "Large-scale demonstration of protection, restoration and management of blue forest ecosystems in European sea basins",
-    "baslangic": "2027-02-09",
-    "bitis": "2027-09-21",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-03-ocean-05"
-  },
-  {
-    "id": "ab-HORIZON-MISS-2027-04-CIT-05",
-    "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-04-CIT-05",
-    "program_adi": "Boosting the transformation towards climate-neutral cities, the net-zero economy and open strategic autonomy through Pre-Commercial Procurement (PCP)",
-    "baslangic": "2027-02-09",
-    "bitis": "2027-10-07",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-04-cit-05"
-  },
-  {
-    "id": "ab-HORIZON-MISS-2027-04-CIT-CCRI-04",
-    "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-04-CIT-CCRI-04",
-    "program_adi": "Advancing circular logistics solutions in cities",
-    "baslangic": "2027-02-09",
-    "bitis": "2027-10-07",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-04-cit-ccri-04"
-  },
-  {
-    "id": "ab-HORIZON-HLTH-2027-01-DISEASE-10",
-    "kurum": "AB",
-    "baslik": "HORIZON-HLTH-2027-01-DISEASE-10",
-    "program_adi": "Prevention and management of chronic non-communicable diseases in children and young people (GACD)",
-    "baslangic": "2026-10-29",
-    "bitis": "2027-02-17",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-disease-10"
-  },
-  {
-    "id": "ab-HORIZON-MISS-2027-02-CANCER-06",
-    "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-02-CANCER-06",
-    "program_adi": "Support a Young Cancer Survivor Quality of Life (QoL) research programme by cancer charities and funding agencies",
-    "baslangic": "2027-02-10",
-    "bitis": "2027-09-16",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-02-cancer-06"
-  },
-  {
-    "id": "ab-HORIZON-BRIDGING-2027-02-05",
-    "kurum": "AB",
-    "baslik": "HORIZON-BRIDGING-2027-02-05",
-    "program_adi": "Advancing promising results from Pillar II collaborative research through the innovation journey",
-    "baslangic": "2026-10-20",
+    "baslik": "HORIZON-JU-EUROHPC-2026-QML-07-01",
+    "program_adi": "Quantum Machine Learning",
+    "baslangic": "2026-06-02",
     "bitis": "2027-01-28",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-02-05"
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-eurohpc-2026-qml-07-01"
   },
   {
-    "id": "ab-HORIZON-CL2-2027-02-HERITAGE-09-two-stage",
+    "id": "ab-ERASMUS-EDU-2027-CBHE-REGION-3",
     "kurum": "AB",
-    "baslik": "HORIZON-CL2-2027-02-HERITAGE-09-two-stage",
-    "program_adi": "Open topic: Impact-driven research on realising the full potential of cultural heritage, arts and cultural and creative industries",
-    "baslangic": "2027-03-02",
-    "bitis": "2027-09-30",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl2-2027-02-heritage-09-two-stage"
+    "baslik": "ERASMUS-EDU-2027-CBHE-REGION-3",
+    "program_adi": "Capacity Building in Higher Education: South Mediterranean",
+    "baslangic": "2026-12-03",
+    "bitis": "2027-02-09",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-3"
   },
   {
-    "id": "ab-HORIZON-HLTH-2027-02-TOOL-01-two-stage",
+    "id": "ab-ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
     "kurum": "AB",
-    "baslik": "HORIZON-HLTH-2027-02-TOOL-01-two-stage",
-    "program_adi": "Development of predictive biomarkers of disease progression and treatment response by using AI methodologies for chronic non-communicable diseases",
-    "baslangic": "2026-10-29",
-    "bitis": "2027-09-16",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-tool-01-two-stage"
+    "baslik": "ERASMUS-EDU-2027-CBHE-CROSS-REGIONAL",
+    "program_adi": "Capacity Building in Higher Education: Cross-Regional",
+    "baslangic": "2026-12-03",
+    "bitis": "2027-02-09",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-cross-regional"
   },
   {
-    "id": "ab-HORIZON-HLTH-2027-01-STAYHLTH-01",
+    "id": "ab-ERASMUS-EDU-2027-CBHE-REGION-1",
     "kurum": "AB",
-    "baslik": "HORIZON-HLTH-2027-01-STAYHLTH-01",
-    "program_adi": "Addressing disabilities through the life course to support independent living and inclusion",
-    "baslangic": "2026-10-29",
-    "bitis": "2027-02-17",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-stayhlth-01"
+    "baslik": "ERASMUS-EDU-2027-CBHE-REGION-1",
+    "program_adi": "Capacity Building in Higher Education: Western Balkans",
+    "baslangic": "2026-12-03",
+    "bitis": "2027-02-09",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-1"
   },
   {
-    "id": "ab-HORIZON-CL6-2027-02-FARM2FORK-02-two-stage",
+    "id": "ab-ERASMUS-YOUTH-2027-CB-SMC",
     "kurum": "AB",
-    "baslik": "HORIZON-CL6-2027-02-FARM2FORK-02-two-stage",
-    "program_adi": "Optimising the water-nutrient-energy nexus for sustainable and climate smart agriculture in Africa (FNSSA)",
-    "baslangic": "2027-02-04",
-    "bitis": "2027-09-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-02-two-stage"
+    "baslik": "ERASMUS-YOUTH-2027-CB-SMC",
+    "program_adi": "Capacity Building in the field of Youth in South Mediterranean Countries",
+    "baslangic": "2026-12-02",
+    "bitis": "2027-03-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-youth-2027-cb-smc"
   },
   {
-    "id": "ab-HORIZON-CL6-2027-03-GOVERNANCE-02",
+    "id": "ab-ERASMUS-YOUTH-2027-YOUTH-TOG",
     "kurum": "AB",
-    "baslik": "HORIZON-CL6-2027-03-GOVERNANCE-02",
-    "program_adi": "Improving analytical capacity for sustainable competitiveness of the agricultural sector",
-    "baslangic": "2027-02-04",
-    "bitis": "2027-05-11",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-03-governance-02"
+    "baslik": "ERASMUS-YOUTH-2027-YOUTH-TOG",
+    "program_adi": "European Youth Together 2027",
+    "baslangic": "2026-12-02",
+    "bitis": "2027-03-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-youth-2027-youth-tog"
   },
   {
-    "id": "ab-HORIZON-CL6-2027-03-GOVERNANCE-04",
+    "id": "ab-ERASMUS-YOUTH-2027-PCOOP-ENGO",
     "kurum": "AB",
-    "baslik": "HORIZON-CL6-2027-03-GOVERNANCE-04",
-    "program_adi": "AI supporting informed advice for farmers and foresters to improve competitiveness and sustainability",
-    "baslangic": "2027-02-04",
-    "bitis": "2027-05-11",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-03-governance-04"
+    "baslik": "ERASMUS-YOUTH-2027-PCOOP-ENGO",
+    "program_adi": "Partnerships for Cooperation - Cooperation Partnerships in the field of Youth submitted by European NGOs 2027",
+    "baslangic": "2026-12-02",
+    "bitis": "2027-03-09",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-youth-2027-pcoop-engo"
   },
   {
-    "id": "ab-HORIZON-CL6-2027-03-GOVERNANCE-01",
+    "id": "ab-ERASMUS-EDU-2027-CBHE-REGION-2",
     "kurum": "AB",
-    "baslik": "HORIZON-CL6-2027-03-GOVERNANCE-01",
-    "program_adi": "Strengthening the resilience of European farmers through improved capacity in coping with risks and crises",
-    "baslangic": "2027-02-04",
-    "bitis": "2027-05-11",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-03-governance-01"
+    "baslik": "ERASMUS-EDU-2027-CBHE-REGION-2",
+    "program_adi": "Capacity Building in Higher Education: Neighbourhood East",
+    "baslangic": "2026-12-03",
+    "bitis": "2027-02-09",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-2"
   },
   {
-    "id": "ab-HORIZON-BRIDGING-2027-01-10",
+    "id": "ab-ERASMUS-EDU-2027-CBHE-REGION-5a",
     "kurum": "AB",
-    "baslik": "HORIZON-BRIDGING-2027-01-10",
-    "program_adi": "Autonomous Drive Ambition Cities (IA) - Apply AI",
-    "baslangic": "2026-10-20",
-    "bitis": "2027-02-16",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-01-10"
+    "baslik": "ERASMUS-EDU-2027-CBHE-REGION-5a",
+    "program_adi": "Capacity Building in Higher Education: Asia",
+    "baslangic": "2026-12-03",
+    "bitis": "2027-02-09",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-5a"
   },
   {
-    "id": "ab-HORIZON-MISS-2027-02-CANCER-04",
+    "id": "ab-ERASMUS-EDU-2027-CBHE-REGION-6",
     "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-02-CANCER-04",
-    "program_adi": "Improving equitable health outcomes and added value for and with cancer patients through health-economics research, health systems research and outcomes research",
-    "baslangic": "2027-02-10",
-    "bitis": "2027-09-16",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-02-cancer-04"
+    "baslik": "ERASMUS-EDU-2027-CBHE-REGION-6",
+    "program_adi": "Capacity Building in Higher Education: Central Asia",
+    "baslangic": "2026-12-03",
+    "bitis": "2027-02-09",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-6"
   },
   {
-    "id": "ab-HORIZON-MISS-2027-05-SOIL-06-two-stage",
+    "id": "ab-ERASMUS-EDU-2027-CBHE-REGION-7a",
     "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-05-SOIL-06-two-stage",
-    "program_adi": "Long-term drivers and consequences of soil degradation: learning from the past to improve future soil health",
-    "baslangic": "2027-02-04",
-    "bitis": "2027-09-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-05-soil-06-two-stage"
+    "baslik": "ERASMUS-EDU-2027-CBHE-REGION-7a",
+    "program_adi": "Capacity Building in Higher Education: Middle East",
+    "baslangic": "2026-12-03",
+    "bitis": "2027-02-09",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-7a"
   },
   {
-    "id": "ab-HORIZON-MISS-2027-01-CLIMA-01",
+    "id": "ab-ERASMUS-JMO-2027-OFET-LEARNING-EU",
     "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-01-CLIMA-01",
-    "program_adi": "Demonstrating transformative solutions to increase cross-border climate resilience",
-    "baslangic": "2027-02-09",
-    "bitis": "2027-09-21",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-01-clima-01"
+    "baslik": "ERASMUS-JMO-2027-OFET-LEARNING-EU",
+    "program_adi": "Jean Monnet Actions for other fields of Education and Training: Learning EU",
+    "baslangic": "2026-11-26",
+    "bitis": "2027-02-03",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-jmo-2027-ofet-learning-eu"
   },
   {
-    "id": "ab-HORIZON-EURATOM-2027-02-01",
+    "id": "ab-ERASMUS-EDU-2027-CBHE-REGION-8a",
     "kurum": "AB",
-    "baslik": "HORIZON-EURATOM-2027-02-01",
-    "program_adi": "Key enabling technologies for fusion power plants (European Partnership on Fusion Energy)",
-    "baslangic": "2027-04-15",
-    "bitis": "2027-11-04",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-euratom-2027-02-01"
+    "baslik": "ERASMUS-EDU-2027-CBHE-REGION-8a",
+    "program_adi": "Capacity Building in Higher Education: Pacific",
+    "baslangic": "2026-12-03",
+    "bitis": "2027-02-09",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-8a"
   },
   {
-    "id": "ab-HORIZON-MISS-2027-05-SOIL-05-two-stage",
+    "id": "ab-ERASMUS-EDU-2027-CBHE-REGION-9",
     "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-05-SOIL-05-two-stage",
-    "program_adi": "Innovative biotechnologies to restore soil health and improve agricultural competitiveness and resilience",
-    "baslangic": "2027-02-04",
-    "bitis": "2027-09-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-05-soil-05-two-stage"
+    "baslik": "ERASMUS-EDU-2027-CBHE-REGION-9",
+    "program_adi": "Capacity Building in Higher Education: Sub-Saharan Africa",
+    "baslangic": "2026-12-03",
+    "bitis": "2027-02-09",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-9"
   },
   {
-    "id": "ab-HORIZON-MISS-2027-05-SOIL-02-two-stage",
+    "id": "ab-ERASMUS-YOUTH-2027-CB-WB",
     "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-05-SOIL-02-two-stage",
-    "program_adi": "Living Labs for co-creating solutions to reduce eutrophication from agriculture",
-    "baslangic": "2027-02-04",
-    "bitis": "2027-09-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-05-soil-02-two-stage"
+    "baslik": "ERASMUS-YOUTH-2027-CB-WB",
+    "program_adi": "Capacity Building in the field of Youth in Western Balkans",
+    "baslangic": "2026-12-02",
+    "bitis": "2027-03-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-youth-2027-cb-wb"
   },
   {
-    "id": "ab-HORIZON-MISS-2027-05-SOIL-01-two-stage",
+    "id": "ab-ERASMUS-EDU-2027-CBHE-REGION-10",
     "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-05-SOIL-01-two-stage",
-    "program_adi": "Living labs to enhance soil health in Continental, Black Sea, Pannonian and Steppic biogeographical regions",
-    "baslangic": "2027-02-04",
-    "bitis": "2027-09-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-05-soil-01-two-stage"
+    "baslik": "ERASMUS-EDU-2027-CBHE-REGION-10",
+    "program_adi": "Capacity Building in Higher Education: Latin America",
+    "baslangic": "2026-12-03",
+    "bitis": "2027-02-09",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-10"
   },
   {
-    "id": "ab-HORIZON-MISS-2027-01-CLIMA-02",
+    "id": "ab-ERASMUS-EDU-2027-CBHE-REGION-11",
     "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-01-CLIMA-02",
-    "program_adi": "Researching and applying the potential of Artificial Intelligence to foster climate resilience at the regional and local levels",
-    "baslangic": "2027-02-09",
-    "bitis": "2027-09-21",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-01-clima-02"
+    "baslik": "ERASMUS-EDU-2027-CBHE-REGION-11",
+    "program_adi": "Capacity Building in Higher Education: Caribbean",
+    "baslangic": "2026-12-03",
+    "bitis": "2027-02-09",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-cbhe-region-11"
   },
   {
-    "id": "ab-HORIZON-MISS-2027-05-SOIL-04-two-stage",
+    "id": "ab-ERASMUS-YOUTH-2027-CB-SSA",
     "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-05-SOIL-04-two-stage",
-    "program_adi": "Participatory research on the health of communities in contact with polluted soils",
-    "baslangic": "2027-02-04",
-    "bitis": "2027-09-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-05-soil-04-two-stage"
+    "baslik": "ERASMUS-YOUTH-2027-CB-SSA",
+    "program_adi": "Capacity Building in the field of Youth in Sub-Saharan Africa",
+    "baslangic": "2026-12-02",
+    "bitis": "2027-03-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-youth-2027-cb-ssa"
   },
   {
-    "id": "ab-HORIZON-CL6-2027-02-CLIMATE-01-two-stage",
+    "id": "ab-ERASMUS-YOUTH-2027-CB-NE",
     "kurum": "AB",
-    "baslik": "HORIZON-CL6-2027-02-CLIMATE-01-two-stage",
-    "program_adi": "Open topic: Innovative solutions for the European Water Resilience Strategy",
-    "baslangic": "2027-02-04",
-    "bitis": "2027-09-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-climate-01-two-stage"
-  },
-  {
-    "id": "ab-HORIZON-MISS-2027-04-CIT-01",
-    "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-04-CIT-01",
-    "program_adi": "Innovative microgrids for improved energy system integration and efficiency in urban contexts",
-    "baslangic": "2027-02-09",
-    "bitis": "2027-10-07",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-04-cit-01"
-  },
-  {
-    "id": "ab-HORIZON-MISS-2027-07-CLIMA-CIT-NEB-01",
-    "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-07-CLIMA-CIT-NEB-01",
-    "program_adi": "Urban nature: supporting restoration of urban ecosystems, along urban transport networks and in the built environment",
-    "baslangic": "2027-02-09",
-    "bitis": "2027-09-22",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-07-clima-cit-neb-01"
-  },
-  {
-    "id": "ab-HORIZON-MISS-2027-04-CIT-02",
-    "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-04-CIT-02",
-    "program_adi": "Hydrogen cities",
-    "baslangic": "2027-02-09",
-    "bitis": "2027-10-07",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-04-cit-02"
-  },
-  {
-    "id": "ab-HORIZON-MISS-2027-04-CIT-03",
-    "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-04-CIT-03",
-    "program_adi": "Inclusive and climate resilient multimodal passenger hubs enhancing modal shift towards sustainable transport and shared mobility",
-    "baslangic": "2027-02-09",
-    "bitis": "2027-10-07",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-04-cit-03"
+    "baslik": "ERASMUS-YOUTH-2027-CB-NE",
+    "program_adi": "Capacity Building in the field of Youth in Neighborhood East",
+    "baslangic": "2026-12-02",
+    "bitis": "2027-03-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-youth-2027-cb-ne"
   },
   {
     "id": "ab-HORIZON-HLTH-2026-03-DISEASE-13",
@@ -2593,22 +2521,49 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2026-03-disease-13"
   },
   {
-    "id": "ab-HORIZON-MISS-2027-07-CLIMA-CIT-CCRI-02",
+    "id": "ab-HORIZON-CL4-2027-04-DIGITAL-EMERGING-05",
     "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-07-CLIMA-CIT-CCRI-02",
-    "program_adi": "Deploying innovative wastewater management, treatment and valorisation solutions in European cities and regions in the context of climate change",
-    "baslangic": "2027-02-09",
-    "bitis": "2027-09-22",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-07-clima-cit-ccri-02"
+    "baslik": "HORIZON-CL4-2027-04-DIGITAL-EMERGING-05",
+    "program_adi": "Apply AI: AI-Driven Robotics for Industry: Enabling System Integration and Adoption (IA) (Partnership in AI, Data and Robotics)",
+    "baslangic": "2026-11-17",
+    "bitis": "2027-03-18",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-digital-emerging-05"
   },
   {
-    "id": "ab-HORIZON-HLTH-2027-01-IND-01",
+    "id": "ab-HORIZON-CL4-2027-04-DATA-08",
     "kurum": "AB",
-    "baslik": "HORIZON-HLTH-2027-01-IND-01",
-    "program_adi": "Development of cell-free protein synthesis platforms for discovery and/or production of biologicals",
-    "baslangic": "2026-10-29",
-    "bitis": "2027-02-17",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-ind-01"
+    "baslik": "HORIZON-CL4-2027-04-DATA-08",
+    "program_adi": "Demand-side 3C pilot demonstrators on converged Telco Edge Cloud Infrastructure (IA)",
+    "baslangic": "2026-11-17",
+    "bitis": "2027-03-18",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-data-08"
+  },
+  {
+    "id": "ab-HORIZON-CL4-2027-04-HUMAN-07",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL4-2027-04-HUMAN-07",
+    "program_adi": "Facilitate the engagement of European stakeholders in international digital standardisation (CSA)",
+    "baslangic": "2026-11-17",
+    "bitis": "2027-03-18",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-human-07"
+  },
+  {
+    "id": "ab-HORIZON-CL4-2027-04-HUMAN-01",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL4-2027-04-HUMAN-01",
+    "program_adi": "Advanced and Innovative hardware components for Virtual Worlds (RIA) (Virtual Worlds Partnership)",
+    "baslangic": "2026-11-17",
+    "bitis": "2027-03-18",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-human-01"
+  },
+  {
+    "id": "ab-HORIZON-CL4-2027-04-DATA-03",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL4-2027-04-DATA-03",
+    "program_adi": "New approaches for decentralized, federated and sustainable AI data processing (RIA)",
+    "baslangic": "2026-11-17",
+    "bitis": "2027-03-18",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-data-03"
   },
   {
     "id": "ab-HORIZON-CL4-2027-04-DIGITAL-EMERGING-06",
@@ -2638,24 +2593,6 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-human-02"
   },
   {
-    "id": "ab-HORIZON-CL4-2027-04-DIGITAL-EMERGING-05",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL4-2027-04-DIGITAL-EMERGING-05",
-    "program_adi": "Apply AI: AI-Driven Robotics for Industry: Enabling System Integration and Adoption (IA) (Partnership in AI, Data and Robotics)",
-    "baslangic": "2026-11-17",
-    "bitis": "2027-03-18",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-digital-emerging-05"
-  },
-  {
-    "id": "ab-HORIZON-CL4-2027-04-DATA-08",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL4-2027-04-DATA-08",
-    "program_adi": "Demand-side 3C pilot demonstrators on converged Telco Edge Cloud Infrastructure (IA)",
-    "baslangic": "2026-11-17",
-    "bitis": "2027-03-18",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-data-08"
-  },
-  {
     "id": "ab-HORIZON-CL4-2027-04-DIGITAL-EMERGING-11",
     "kurum": "AB",
     "baslik": "HORIZON-CL4-2027-04-DIGITAL-EMERGING-11",
@@ -2663,51 +2600,6 @@
     "baslangic": "2026-11-17",
     "bitis": "2027-03-18",
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-digital-emerging-11"
-  },
-  {
-    "id": "ab-HORIZON-CL4-2027-04-DATA-03",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL4-2027-04-DATA-03",
-    "program_adi": "New approaches for decentralized, federated and sustainable AI data processing (RIA)",
-    "baslangic": "2026-11-17",
-    "bitis": "2027-03-18",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-data-03"
-  },
-  {
-    "id": "ab-HORIZON-CL4-2027-04-HUMAN-07",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL4-2027-04-HUMAN-07",
-    "program_adi": "Facilitate the engagement of European stakeholders in international digital standardisation (CSA)",
-    "baslangic": "2026-11-17",
-    "bitis": "2027-03-18",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-human-07"
-  },
-  {
-    "id": "ab-HORIZON-CL4-2027-04-DIGITAL-EMERGING-10",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL4-2027-04-DIGITAL-EMERGING-10",
-    "program_adi": "Horizon scanning and foresight in future enabling digital technologies (CSA)",
-    "baslangic": "2026-11-17",
-    "bitis": "2027-03-18",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-digital-emerging-10"
-  },
-  {
-    "id": "ab-HORIZON-CL4-2027-04-HUMAN-01",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL4-2027-04-HUMAN-01",
-    "program_adi": "Advanced and Innovative hardware components for Virtual Worlds (RIA) (Virtual Worlds Partnership)",
-    "baslangic": "2026-11-17",
-    "bitis": "2027-03-18",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-human-01"
-  },
-  {
-    "id": "ab-ERASMUS-SPORT-2027-LSSNCESE",
-    "kurum": "AB",
-    "baslik": "ERASMUS-SPORT-2027-LSSNCESE",
-    "program_adi": "Large scale not-for-profit European sport event",
-    "baslangic": "2026-11-24",
-    "bitis": "2027-01-19",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-lssncese"
   },
   {
     "id": "ab-HORIZON-CL5-2027-01-D1-12",
@@ -2719,6 +2611,15 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-01-d1-12"
   },
   {
+    "id": "ab-HORIZON-CL4-2027-04-DIGITAL-EMERGING-10",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL4-2027-04-DIGITAL-EMERGING-10",
+    "program_adi": "Horizon scanning and foresight in future enabling digital technologies (CSA)",
+    "baslangic": "2026-11-17",
+    "bitis": "2027-03-18",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-digital-emerging-10"
+  },
+  {
     "id": "ab-HORIZON-CL5-2027-01-D1-11",
     "kurum": "AB",
     "baslik": "HORIZON-CL5-2027-01-D1-11",
@@ -2726,15 +2627,6 @@
     "baslangic": "2026-11-17",
     "bitis": "2027-03-04",
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-01-d1-11"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2027-01-D1-07",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2027-01-D1-07",
-    "program_adi": "Advancing understanding, modelling and prediction of extreme events in a changing climate",
-    "baslangic": "2026-11-17",
-    "bitis": "2027-03-04",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-01-d1-07"
   },
   {
     "id": "ab-HORIZON-CL5-2027-01-D1-09",
@@ -2764,13 +2656,13 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-01-d1-10"
   },
   {
-    "id": "ab-ERASMUS-SPORT-2027-SNCESE",
+    "id": "ab-ERASMUS-SPORT-2027-LSSNCESE",
     "kurum": "AB",
-    "baslik": "ERASMUS-SPORT-2027-SNCESE",
-    "program_adi": "Not-for-profit European sport events",
+    "baslik": "ERASMUS-SPORT-2027-LSSNCESE",
+    "program_adi": "Large scale not-for-profit European sport event",
     "baslangic": "2026-11-24",
     "bitis": "2027-01-19",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-sncese"
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-lssncese"
   },
   {
     "id": "ab-HORIZON-CL4-2027-04-DIGITAL-EMERGING-04",
@@ -2791,6 +2683,15 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-step"
   },
   {
+    "id": "ab-HORIZON-CL5-2027-01-D1-07",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL5-2027-01-D1-07",
+    "program_adi": "Advancing understanding, modelling and prediction of extreme events in a changing climate",
+    "baslangic": "2026-11-17",
+    "bitis": "2027-03-04",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-01-d1-07"
+  },
+  {
     "id": "ab-HORIZON-CL5-2027-01-D1-13",
     "kurum": "AB",
     "baslik": "HORIZON-CL5-2027-01-D1-13",
@@ -2800,274 +2701,238 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-01-d1-13"
   },
   {
-    "id": "ab-HORIZON-MISS-2027-03-OCEAN-02",
+    "id": "ab-ERASMUS-SPORT-2027-SNCESE",
     "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-03-OCEAN-02",
-    "program_adi": "Circularity of seafood supply chain",
-    "baslangic": "2027-02-09",
-    "bitis": "2027-09-21",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-03-ocean-02"
+    "baslik": "ERASMUS-SPORT-2027-SNCESE",
+    "program_adi": "Not-for-profit European sport events",
+    "baslangic": "2026-11-24",
+    "bitis": "2027-01-19",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-sport-2027-sncese"
   },
   {
-    "id": "ab-HORIZON-MISS-2027-03-OCEAN-03",
+    "id": "ab-HORIZON-MSCA-2027-COFUND-02-01",
     "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-03-OCEAN-03",
-    "program_adi": "Green, circular and resilient harbours",
-    "baslangic": "2027-02-09",
-    "bitis": "2027-09-21",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-03-ocean-03"
+    "baslik": "HORIZON-MSCA-2027-COFUND-02-01",
+    "program_adi": "MSCA Choose Europe for Science 2027",
+    "baslangic": "2026-12-08",
+    "bitis": "2027-04-06",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-msca-2027-cofund-02-01"
   },
   {
-    "id": "ab-HORIZON-MISS-2027-03-OCEAN-01",
+    "id": "ab-ERASMUS-EDU-2027-VIRT-EXCH-SMC",
     "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-03-OCEAN-01",
-    "program_adi": "Increasing riparian and coastal areas resilience to climate change, including in waterfront cities and islands.",
-    "baslangic": "2027-02-09",
-    "bitis": "2027-09-21",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-03-ocean-01"
+    "baslik": "ERASMUS-EDU-2027-VIRT-EXCH-SMC",
+    "program_adi": "Erasmus+ Virtual Exchanges in South Mediterranean Countries",
+    "baslangic": "2027-07-06",
+    "bitis": "2027-10-12",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-virt-exch-smc"
   },
   {
-    "id": "ab-HORIZON-HLTH-2027-01-DISEASE-05",
+    "id": "ab-ERASMUS-EDU-2027-VIRT-EXCH-SSA",
     "kurum": "AB",
-    "baslik": "HORIZON-HLTH-2027-01-DISEASE-05",
-    "program_adi": "Development of novel small molecule antiviral therapeutics for pathogens with epidemic potential",
+    "baslik": "ERASMUS-EDU-2027-VIRT-EXCH-SSA",
+    "program_adi": "Erasmus+ Virtual Exchanges in Sub-Saharan Africa",
+    "baslangic": "2027-07-06",
+    "bitis": "2027-10-12",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-virt-exch-ssa"
+  },
+  {
+    "id": "ab-ERASMUS-EDU-2027-VIRT-EXCH-WB",
+    "kurum": "AB",
+    "baslik": "ERASMUS-EDU-2027-VIRT-EXCH-WB",
+    "program_adi": "Erasmus+ Virtual Exchanges in Western Balkans",
+    "baslangic": "2027-07-06",
+    "bitis": "2027-10-12",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-virt-exch-wb"
+  },
+  {
+    "id": "ab-HORIZON-HLTH-2027-02-DISEASE-01-two-stage",
+    "kurum": "AB",
+    "baslik": "HORIZON-HLTH-2027-02-DISEASE-01-two-stage",
+    "program_adi": "Innovative healthcare interventions for non-communicable diseases",
     "baslangic": "2026-10-29",
-    "bitis": "2027-02-17",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-01-disease-05"
-  },
-  {
-    "id": "ab-HORIZON-NATURE-2027-04-01",
-    "kurum": "AB",
-    "baslik": "HORIZON-NATURE-2027-04-01",
-    "program_adi": "A stronger Global Ocean Observing System to enhance Europe’s strategic autonomy, climate resilience and biodiversity conservation",
-    "baslangic": "2026-10-06",
-    "bitis": "2027-02-16",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-nature-2027-04-01"
-  },
-  {
-    "id": "ab-DIGITAL-ECCC-2027-DEPLOY-CYBER-11-NCC",
-    "kurum": "AB",
-    "baslik": "DIGITAL-ECCC-2027-DEPLOY-CYBER-11-NCC",
-    "program_adi": "Enhancing the NCC Network",
-    "baslangic": "2026-09-01",
-    "bitis": "2027-01-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/digital-eccc-2027-deploy-cyber-11-ncc"
-  },
-  {
-    "id": "ab-HORIZON-MISS-2027-02-CANCER-05",
-    "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-02-CANCER-05",
-    "program_adi": "Pre-commercial procurement of affordable solutions for healthcare systems in the areas of cancer technologies, cancer medical devices, or cancer medicines",
-    "baslangic": "2027-02-10",
     "bitis": "2027-09-16",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-02-cancer-05"
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-hlth-2027-02-disease-01-two-stage"
   },
   {
-    "id": "ab-HORIZON-BRIDGING-2027-01-13",
+    "id": "ab-HORIZON-EURATOM-2027-01-01",
     "kurum": "AB",
-    "baslik": "HORIZON-BRIDGING-2027-01-13",
-    "program_adi": "EU Frontier AI Initiative: Advanced Scaling Frameworks for High-Performance AI Models (RIA) - Apply AI",
-    "baslangic": "2026-10-20",
+    "baslik": "HORIZON-EURATOM-2027-01-01",
+    "program_adi": "Key enabling technologies for fusion power plants (European Partnership on Fusion Energy)",
+    "baslangic": "2026-09-15",
+    "bitis": "2027-03-04",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-euratom-2027-01-01"
+  },
+  {
+    "id": "ab-HORIZON-MISS-2027-06-SOIL-CANCER",
+    "kurum": "AB",
+    "baslik": "HORIZON-MISS-2027-06-SOIL-CANCER",
+    "program_adi": "Living labs to monitor and mitigate carcinogenic substances in and originating from soils: Evaluating their effects on human cancer risks",
+    "baslangic": "2027-02-04",
+    "bitis": "2027-09-21",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-06-soil-cancer"
+  },
+  {
+    "id": "ab-ERASMUS-EDU-2027-PEX-EMJM-MOB",
+    "kurum": "AB",
+    "baslik": "ERASMUS-EDU-2027-PEX-EMJM-MOB",
+    "program_adi": "Erasmus Mundus Joint Masters",
+    "baslangic": "2026-11-19",
     "bitis": "2027-02-16",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-01-13"
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2027-pex-emjm-mob"
   },
   {
-    "id": "ab-HORIZON-BRIDGING-2027-01-12",
+    "id": "ab-HORIZON-RAISE-2027-01-02",
     "kurum": "AB",
-    "baslik": "HORIZON-BRIDGING-2027-01-12",
-    "program_adi": "Large-Scale piloting of next-generation AI-driven digital platforms for a more affordable, secure and sustainable European energy system (IA) - Apply AI",
-    "baslangic": "2026-10-20",
-    "bitis": "2027-02-16",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-bridging-2027-01-12"
+    "baslik": "HORIZON-RAISE-2027-01-02",
+    "program_adi": "Automated Scientific Discovery – Food (RAISE pilot)",
+    "baslangic": "2026-10-13",
+    "bitis": "2027-02-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-raise-2027-01-02"
   },
   {
-    "id": "ab-HORIZON-MISS-2027-02-CANCER-01",
+    "id": "ab-HORIZON-RAISE-2027-01-01",
     "kurum": "AB",
-    "baslik": "HORIZON-MISS-2027-02-CANCER-01",
-    "program_adi": "Leveraging functional genomics to reveal novel targets for cancer treatment",
-    "baslangic": "2027-02-10",
-    "bitis": "2027-09-16",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-miss-2027-02-cancer-01"
+    "baslik": "HORIZON-RAISE-2027-01-01",
+    "program_adi": "Automated Scientific Discovery - Materials Science (RAISE pilot) (RIA)",
+    "baslangic": "2026-10-13",
+    "bitis": "2027-02-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-raise-2027-01-01"
   },
   {
-    "id": "ab-HORIZON-CL6-2026-02-COMMUNITIES-01",
+    "id": "ab-HORIZON-RAISE-2027-01-04",
     "kurum": "AB",
-    "baslik": "HORIZON-CL6-2026-02-COMMUNITIES-01",
-    "program_adi": "Boosting sustainable competitiveness in rural areas through innovation",
-    "baslangic": "2026-01-14",
-    "bitis": "2026-04-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2026-02-communities-01"
+    "baslik": "HORIZON-RAISE-2027-01-04",
+    "program_adi": "Developing a model for a Data Lab for Science linking with EOSC and RAISE (RAISE pilot) (CSA)",
+    "baslangic": "2026-10-13",
+    "bitis": "2027-02-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-raise-2027-01-04"
   },
   {
-    "id": "ab-HORIZON-JU-CLEAN-AVIATION-2026-04-CSA-01",
+    "id": "ab-HORIZON-CL4-2027-01-MAT-PROD-22",
     "kurum": "AB",
-    "baslik": "HORIZON-JU-CLEAN-AVIATION-2026-04-CSA-01",
-    "program_adi": "Operational stakeholders’ group to support the deployment of Clean Aviation aircraft concepts and technologies",
-    "baslangic": "2026-03-31",
-    "bitis": "2026-05-19",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-clean-aviation-2026-04-csa-01"
+    "baslik": "HORIZON-CL4-2027-01-MAT-PROD-22",
+    "program_adi": "Innovative advanced materials and new production processes – reducing dependencies on Critical and Strategic Raw Materials (IA) (Innovative Advanced Materials for the EU and Processes4Planet partnerships)",
+    "baslangic": "2026-10-13",
+    "bitis": "2027-02-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-22"
   },
   {
-    "id": "ab-ERASMUS-EDU-2025-PI-FORWARD-HE-LD",
+    "id": "ab-HORIZON-CL4-2027-01-MAT-PROD-17",
     "kurum": "AB",
-    "baslik": "ERASMUS-EDU-2025-PI-FORWARD-HE-LD",
-    "program_adi": "Leadership Development programme for higher education institutions’ leaders",
-    "baslangic": "2025-12-03",
-    "bitis": "2026-03-19",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/erasmus-edu-2025-pi-forward-he-ld"
+    "baslik": "HORIZON-CL4-2027-01-MAT-PROD-17",
+    "program_adi": "Expert network on Critical raw materials (CSA)",
+    "baslangic": "2026-10-13",
+    "bitis": "2027-02-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-17"
   },
   {
-    "id": "ab-HORIZON-CL6-2026-02-FARM2FORK-04",
+    "id": "ab-HORIZON-CL4-2027-01-MAT-PROD-47",
     "kurum": "AB",
-    "baslik": "HORIZON-CL6-2026-02-FARM2FORK-04",
-    "program_adi": "Accelerating the development of breeding tools for perennial crops, specifically fruits and nuts",
-    "baslangic": "2026-01-14",
-    "bitis": "2026-04-14",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2026-02-farm2fork-04"
+    "baslik": "HORIZON-CL4-2027-01-MAT-PROD-47",
+    "program_adi": "Pilot access schemes to Technology Infrastructures for European startups, scaleups and innovative SMEs (CSA)",
+    "baslangic": "2026-10-13",
+    "bitis": "2027-02-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-47"
   },
   {
-    "id": "ab-HORIZON-CL6-2025-03-GOVERNANCE-14",
+    "id": "ab-HORIZON-CL4-2027-01-MAT-PROD-16",
     "kurum": "AB",
-    "baslik": "HORIZON-CL6-2025-03-GOVERNANCE-14",
-    "program_adi": "Preparing farmers, their workforce and advisors to the future of agriculture by providing the relevant knowledge, skills and competences at the right time and place",
+    "baslik": "HORIZON-CL4-2027-01-MAT-PROD-16",
+    "program_adi": "Technologies for innovative processing of raw materials (IA)",
+    "baslangic": "2026-10-13",
+    "bitis": "2027-02-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-16"
+  },
+  {
+    "id": "ab-HORIZON-CL4-2027-01-MAT-PROD-06",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL4-2027-01-MAT-PROD-06",
+    "program_adi": "Circular innovative advanced materials: facilitating the transition from design to markets (RIA) (Innovative Advanced Materials for the EU and Made in Europe partnerships)",
+    "baslangic": "2026-10-13",
+    "bitis": "2027-02-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-06"
+  },
+  {
+    "id": "ab-HORIZON-CL4-2027-01-MAT-PROD-08",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL4-2027-01-MAT-PROD-08",
+    "program_adi": "Textile circularity through advanced processing and manufacturing technologies and system approaches (IA) (Textiles for the Future partnership)",
+    "baslangic": "2026-10-13",
+    "bitis": "2027-02-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-08"
+  },
+  {
+    "id": "ab-HORIZON-CL4-2027-01-MAT-PROD-03",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL4-2027-01-MAT-PROD-03",
+    "program_adi": "Factory processes and automation for de- and re-manufacturing (RIA) (Made in Europe partnership)",
+    "baslangic": "2026-10-13",
+    "bitis": "2027-02-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-03"
+  },
+  {
+    "id": "ab-HORIZON-CL4-2027-01-MAT-PROD-42",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL4-2027-01-MAT-PROD-42",
+    "program_adi": "Unlocking the potential of academic intellectual assets for industry, SMEs and startups (CSA)",
+    "baslangic": "2026-10-13",
+    "bitis": "2027-02-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-42"
+  },
+  {
+    "id": "ab-HORIZON-CL4-2027-01-MAT-PROD-49",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL4-2027-01-MAT-PROD-49",
+    "program_adi": "‘Proof of market’ to improve valorisation and commercialisation of Horizon generated R&I results (IA)",
+    "baslangic": "2026-10-13",
+    "bitis": "2027-02-02",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-49"
+  },
+  {
+    "id": "ab-HORIZON-WIDERA-2026-03-WIDENING-01",
+    "kurum": "AB",
+    "baslik": "HORIZON-WIDERA-2026-03-WIDENING-01",
+    "program_adi": "Hop-On Facility",
+    "baslangic": "2026-01-13",
+    "bitis": "2026-09-24",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2026-03-widening-01"
+  },
+  {
+    "id": "ab-HORIZON-CL6-2025-03-GOVERNANCE-06",
+    "kurum": "AB",
+    "baslik": "HORIZON-CL6-2025-03-GOVERNANCE-06",
+    "program_adi": "Strengthening and connecting bioeconomy networks",
     "baslangic": "2025-05-06",
     "bitis": "2025-09-24",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2025-03-governance-14"
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2025-03-governance-06"
   },
   {
-    "id": "ab-HORIZON-CL6-2025-03-GOVERNANCE-12",
+    "id": "ab-HORIZON-CL6-2025-03-GOVERNANCE-03",
     "kurum": "AB",
-    "baslik": "HORIZON-CL6-2025-03-GOVERNANCE-12",
-    "program_adi": "Increasing knowledge flows to practice within Agricultural Knowledge and Innovation Systems (AKIS) via thematic networks",
+    "baslik": "HORIZON-CL6-2025-03-GOVERNANCE-03",
+    "program_adi": "Boosting the attractiveness of agriculture and the connection between the farming community and society",
     "baslangic": "2025-05-06",
     "bitis": "2025-09-24",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2025-03-governance-12"
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2025-03-governance-03"
   },
   {
-    "id": "ab-HORIZON-CL6-2025-03-GOVERNANCE-13",
+    "id": "ab-HORIZON-CL5-2024-D4-02-03",
     "kurum": "AB",
-    "baslik": "HORIZON-CL6-2025-03-GOVERNANCE-13",
-    "program_adi": "Strengthening knowledge and skills of advisors and integrating them within Agricultural Knowledge and Innovation Systems (AKIS) via an EU advisory network",
-    "baslangic": "2025-05-06",
-    "bitis": "2025-09-24",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2025-03-governance-13"
+    "baslik": "HORIZON-CL5-2024-D4-02-03",
+    "program_adi": "BIM-based processes and digital twins for facilitating and optimising circular energy renovation (Built4People Partnership)",
+    "baslangic": "2024-09-16",
+    "bitis": "2025-02-03",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2024-d4-02-03"
   },
   {
-    "id": "ab-HORIZON-CL5-2024-D3-02-09",
+    "id": "ab-HORIZON-ER-JU-2025-FA7-01",
     "kurum": "AB",
-    "baslik": "HORIZON-CL5-2024-D3-02-09",
-    "program_adi": "Demonstrations of innovative floating wind concepts",
-    "baslangic": "2024-09-17",
-    "bitis": "2025-02-04",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2024-d3-02-09"
-  },
-  {
-    "id": "ab-HORIZON-CL6-2026-03-GOVERNANCE-06",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL6-2026-03-GOVERNANCE-06",
-    "program_adi": "A services and business incubator for geospatial open-source developments",
-    "baslangic": "2026-01-14",
-    "bitis": "2026-04-15",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2026-03-governance-06"
-  },
-  {
-    "id": "ab-HORIZON-CL4-2026-04-DIGITAL-EMERGING-15",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL4-2026-04-DIGITAL-EMERGING-15",
-    "program_adi": "Strengthening the cooperation of semiconductor-intensive EU regions (CSA)",
-    "baslangic": "2026-01-15",
-    "bitis": "2026-04-15",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2026-04-digital-emerging-15"
-  },
-  {
-    "id": "ab-HORIZON-CL5-2024-D3-02-02",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL5-2024-D3-02-02",
-    "program_adi": "Development of next generation synthetic renewable fuel technologies",
-    "baslangic": "2024-09-17",
-    "bitis": "2025-02-04",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2024-d3-02-02"
-  },
-  {
-    "id": "ab-HORIZON-CL6-2026-03-GOVERNANCE-07",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL6-2026-03-GOVERNANCE-07",
-    "program_adi": "Interconnect Earth Observation research for addressing environmental policies",
-    "baslangic": "2026-01-14",
-    "bitis": "2026-04-15",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2026-03-governance-07"
-  },
-  {
-    "id": "ab-HORIZON-CL6-2026-03-GOVERNANCE-09",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL6-2026-03-GOVERNANCE-09",
-    "program_adi": "Increasing knowledge flows to practice within AKIS via EU thematic knowledge hubs",
-    "baslangic": "2026-01-14",
-    "bitis": "2026-04-15",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2026-03-governance-09"
-  },
-  {
-    "id": "ab-HORIZON-JU-SNS-2025-01-STREAM-B-03-01",
-    "kurum": "AB",
-    "baslik": "HORIZON-JU-SNS-2025-01-STREAM-B-03-01",
-    "program_adi": "6G NTN-TN Unification/Integration",
-    "baslangic": "2025-05-22",
-    "bitis": "2025-09-18",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-sns-2025-01-stream-b-03-01"
-  },
-  {
-    "id": "ab-HORIZON-JU-CLEAN-AVIATION-2026-04-FTA-05",
-    "kurum": "AB",
-    "baslik": "HORIZON-JU-CLEAN-AVIATION-2026-04-FTA-05",
-    "program_adi": "Cryo-cooled power electronics for a fully electric hydrogen fuel cell powered aircraft",
-    "baslangic": "2026-03-31",
-    "bitis": "2026-05-19",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-clean-aviation-2026-04-fta-05"
-  },
-  {
-    "id": "ab-HORIZON-CL6-2026-02-FARM2FORK-01-two-stage",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL6-2026-02-FARM2FORK-01-two-stage",
-    "program_adi": "Open topic: Improving the competitiveness of the agricultural sector by enhancing the efficient and sustainable use of agricultural production factors",
-    "baslangic": "2026-02-12",
-    "bitis": "2026-09-15",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2026-02-farm2fork-01-two-stage"
-  },
-  {
-    "id": "ab-HORIZON-JU-CLEAN-AVIATION-2026-04-FTA-07",
-    "kurum": "AB",
-    "baslik": "HORIZON-JU-CLEAN-AVIATION-2026-04-FTA-07",
-    "program_adi": "Innovative light weight and reliable liquid hydrogen tank",
-    "baslangic": "2026-03-31",
-    "bitis": "2026-05-19",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-clean-aviation-2026-04-fta-07"
-  },
-  {
-    "id": "ab-HORIZON-JU-CLEAN-AVIATION-2026-04-FTA-04",
-    "kurum": "AB",
-    "baslik": "HORIZON-JU-CLEAN-AVIATION-2026-04-FTA-04",
-    "program_adi": "Key Technologies for Loads Control Lidar for Ultra-efficient SMR aircraft",
-    "baslangic": "2026-03-31",
-    "bitis": "2026-05-19",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-clean-aviation-2026-04-fta-04"
-  },
-  {
-    "id": "ab-HORIZON-JU-CLEAN-AVIATION-2026-04-FTA-06",
-    "kurum": "AB",
-    "baslik": "HORIZON-JU-CLEAN-AVIATION-2026-04-FTA-06",
-    "program_adi": "Superconducting motor windings for a fully electric hydrogen fuel cell powered aircraft",
-    "baslangic": "2026-03-31",
-    "bitis": "2026-05-19",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-ju-clean-aviation-2026-04-fta-06"
-  },
-  {
-    "id": "ab-HORIZON-EIC-2026-PRIZE-ICAPITAL-01",
-    "kurum": "AB",
-    "baslik": "HORIZON-EIC-2026-PRIZE-ICAPITAL-01",
-    "program_adi": "The European Capital of Innovation Award iCapital Category HORIZON-EIC-2026-ICAPITAL",
-    "baslangic": "2026-05-05",
-    "bitis": "2026-08-04",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2026-prize-icapital-01"
+    "baslik": "HORIZON-ER-JU-2025-FA7-01",
+    "program_adi": "Further Technological development of Maglev-derived Systems",
+    "baslangic": "2025-02-26",
+    "bitis": "2025-05-07",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-er-ju-2025-fa7-01"
   },
   {
     "id": "ab-HORIZON-CL5-2026-10-D6-10",
@@ -3318,8 +3183,8 @@
     "baslik": "1002-A HIZLI DESTEK MODÜLÜ",
     "program_adi": "1002 - HIZLI DESTEK PROGRAMI",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "https://tubitak.gov.tr/tr/destekler/akademik/ulusal-destek-programlari/1002-hizli-destek-modulu"
   },
   {
@@ -3328,8 +3193,8 @@
     "baslik": "1002-B ACİL DESTEK MODÜLÜ",
     "program_adi": "1002 - HIZLI DESTEK PROGRAMI",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "https://tubitak.gov.tr/tr/destekler/akademik/ulusal-destek-programlari/1002-b-acil-destek-modulu"
   },
   {
@@ -3338,8 +3203,8 @@
     "baslik": "ULUSAL YENİ FİKİRLER VE ÜRÜNLER ARAŞTIRMA DESTEK PROGRAMI",
     "program_adi": "1005 - ULUSAL YENİ FİKİRLER VE ÜRÜNLER ARAŞTIRMA DESTEK PROGRAMI",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "https://tubitak.gov.tr/tr/destekler/akademik/ulusal-destek-programlari/1005-ulusal-yeni-fikirler-ve-urunler-arastirma-destek-programi"
   },
   {
@@ -3348,8 +3213,8 @@
     "baslik": "3005-A POLİTİKA GELİŞTİRME MODÜLÜ",
     "program_adi": "3005 - SOSYAL VE BEŞERİ BİLİMLERDE YENİLİKÇİ ÇÖZÜMLER ARAŞTIRMA PROJELERİ DESTEKLEME PROGRAMI",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "https://ardeb-pbs.tubitak.gov.tr/"
   },
   {
@@ -3358,8 +3223,8 @@
     "baslik": "3005-B TEKNOLOJİK İLERLEMELERİN TOPLUMSAL ETKİLERİ MODÜLÜ",
     "program_adi": "3005 - SOSYAL VE BEŞERİ BİLİMLERDE YENİLİKÇİ ÇÖZÜMLER ARAŞTIRMA PROJELERİ DESTEKLEME PROGRAMI",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "https://ardeb-pbs.tubitak.gov.tr/"
   },
   {
@@ -3368,8 +3233,8 @@
     "baslik": "KARİYER GELİŞTİRME PROGRAMI",
     "program_adi": "3501 - KARİYER GELİŞTİRME PROGRAMI",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "https://tubitak.gov.tr/tr/destekler/akademik/ulusal-destek-programlari/3501-kariyer-gelistirme-programi"
   },
   {
@@ -3378,8 +3243,8 @@
     "baslik": "1004 Platformları İle İş Birliği Çağrısı",
     "program_adi": "BİLİMSEL VE TEKNOLOJİK ARAŞTIRMA PROJELERİ - ÖZEL ÇAĞRILAR",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "https://tubitak.gov.tr/sites/default/files/2024-08/1004_platformlari_ile_isbirligi_cagrisi_bilgi_notu.pdf"
   },
   {
@@ -3388,8 +3253,8 @@
     "baslik": "4001 - A Ulusal Yarışma/Etkinlik Katılım Desteği (3. Dönem)",
     "program_adi": "4001 ULUSAL VE ULUSLARARASI YARIŞMA/ETKİNLİK KATILIM DESTEĞİ",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "https://tubitak.gov.tr/4001"
   },
   {
@@ -3398,8 +3263,8 @@
     "baslik": "4001- B Uluslararası Yarışma/Etkinlik Katılım Desteği (3. Dönem)",
     "program_adi": "4001 ULUSAL VE ULUSLARARASI YARIŞMA/ETKİNLİK KATILIM DESTEĞİ",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "https://tubitak.gov.tr/4001"
   },
   {
@@ -3408,8 +3273,8 @@
     "baslik": "4003-T Atölye Kurulum ve Faaliyet Dönemi Projesi Çağrısı",
     "program_adi": "4003-T MİLLİ TEKNOLOJİ ATÖLYELERİ DESTEK PROGRAMI",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "https://tubitak.gov.tr/tr/destekler/bilim-toplum/ulusal-destek-programlari/milli-teknoloji-atolyeleri-proje-destegi"
   },
   {
@@ -3418,8 +3283,8 @@
     "baslik": "2515 - COST Aksiyon Üyeleri Ar-Ge Destek Programı",
     "program_adi": "COST DESTEKLERİ",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "https://www.tubitak.gov.tr/tr/kurumsal/uluslararasi/cok-tarafli-programlar/cost/icerik-2515-cost-aksiyon-uyeleri-ar-ge-destek-programi"
   },
   {
@@ -3428,8 +3293,8 @@
     "baslik": "COST Aksiyonu Yönetim Komitesi (Management Committee-MC) Katılım Başvurusu - Destek Mektubu ile Başvuru",
     "program_adi": "COST DESTEKLERİ",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "https://tubitak.gov.tr/tr/destekler/uluslararasi-birlikleri/coklu-birligi-programlari/cost-bilim-ve-teknolojide-avrupa-isbirligi"
   },
   {
@@ -3438,8 +3303,8 @@
     "baslik": "COST Aksiyonu Yönetim Komitesi (Management Committee-MC) Katılım Başvurusu - Devam Eden/Tamamlanmış Proje ile Başvuru",
     "program_adi": "COST DESTEKLERİ",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "https://tubitak.gov.tr/tr/destekler/uluslararasi-birlikleri/coklu-birligi-programlari/cost-bilim-ve-teknolojide-avrupa-isbirligi"
   },
   {
@@ -3448,8 +3313,8 @@
     "baslik": "IRASME",
     "program_adi": "ÇOKLU İŞBİRLİĞİ DESTEK PROGRAMLARI",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "https://tubitak.gov.tr/sites/default/files/2025-06/IRASME_Ulusal_Surecler_Dokumani.pdf"
   },
   {
@@ -3458,8 +3323,8 @@
     "baslik": "CORNET",
     "program_adi": "ÇOKLU İŞBİRLİĞİ DESTEK PROGRAMLARI",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "https://tubitak.gov.tr/sites/default/files/2026-02/CORNET-Ulusal_Kurallar_Dokumani.pdf"
   },
   {
@@ -3468,8 +3333,8 @@
     "baslik": "2501 - Araştırma Projeleri - ABD Ulusal Bilim Vakfı (NSF) ile İkili İşbirliği Programı",
     "program_adi": "İKİLİ İŞBİRLİĞİ DESTEK PROGRAMLARI",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "http://www.tubitak.gov.tr/tr/kurumsal/uluslararasi/ikili-isbirligi-destekleri/2501/icerik-2501-abd-ulusal-bilim-vakfi-nsf-ile-ikili-isbirligi-programi"
   },
   {
@@ -3478,8 +3343,8 @@
     "baslik": "2502 - Araştırma Projeleri - Bulgaristan Bilimler Akademisi (BAS) ile İkili İşbirliği Programı",
     "program_adi": "İKİLİ İŞBİRLİĞİ DESTEK PROGRAMLARI",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "https://tubitak.gov.tr/tr/destekler/uluslararasi-birlikleri/ikili-birligi-programlari/2502-bulgaristan-bilimler-akademisi-bas-ile-ikili-isbirligi-programi"
   },
   {
@@ -3488,8 +3353,8 @@
     "baslik": "2507 - Araştırma Projeleri - Almanya Araştırmalar Konseyi (DFG) ile İkili İşbirliği Programı",
     "program_adi": "İKİLİ İŞBİRLİĞİ DESTEK PROGRAMLARI",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "https://tubitak.gov.tr/sites/default/files/2024-08/2507_TUBITAK_DFG_CfP_standingopen.pdf"
   },
   {
@@ -3498,8 +3363,8 @@
     "baslik": "2501 - Ar-Ge ve Yenilik Projeleri - ABD Ulusal Bilim Vakfı (NSF) ile İkili İşbirliği Programı",
     "program_adi": "İKİLİ İŞBİRLİĞİ DESTEK PROGRAMLARI",
     "surekli_acik": true,
-    "baslangic": "2026-11-30",
-    "bitis": "2026-11-30",
+    "baslangic": "2026-12-01",
+    "bitis": "2026-12-01",
     "url": "http://www.tubitak.gov.tr/tr/kurumsal/uluslararasi/ikili-isbirligi-destekleri/2501/icerik-2501-abd-ulusal-bilim-vakfi-nsf-ile-ikili-isbirligi-programi"
   },
   {

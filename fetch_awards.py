@@ -412,6 +412,17 @@ def fetch_tuseb_awards():
     print(f"TÜSEB Ödülleri (TBYS): {len(results)} kayıt bulundu.")
     return results
 
+AMS_EXCLUDE_TITLE_KEYWORDS = (
+    "fellowship",
+    "internship",
+    "scholarship",
+    "travel grant",
+    "mass media",
+    "congressional",
+    "summer program",
+)
+
+
 def fetch_ams_awards():
     url = "https://www.ams.org/prizes-awards/palist.cgi?deadline=yes&sort=keyword-asc"
     resp = fetch_url_with_retry(url, timeout=15)
@@ -431,6 +442,12 @@ def fetch_ams_awards():
         "united states citizen",
         "u.s. resident",
         "residents of the united states",
+        "permanent resident",
+        "studying in the u.s.",
+        "institutions in the united states",
+        "u.s. institution",
+        "north american institution",
+        "visas that allow",
     ]
 
     results = []
@@ -440,12 +457,16 @@ def fetch_ams_awards():
         href = a["href"].strip()
         if "paview.cgi" not in href:
             continue
-        
+
         title = a.get_text(" ", strip=True)
-        if not title or len(title) < 4 or "archive" in title.lower():
+        title_lower = title.lower()
+        if not title or len(title) < 4 or "archive" in title_lower:
             continue
 
-        
+        # Ödül değil burs/staj/hibe olan başlıkları baştan ele
+        if any(k in title_lower for k in AMS_EXCLUDE_TITLE_KEYWORDS):
+            continue
+
         full_url = urljoin(url, href).split("#")[0]
         if full_url in seen:
             continue
@@ -456,7 +477,7 @@ def fetch_ams_awards():
         if len(block_text) <= len(title) + 10 and container and container.parent:
             block_text = container.parent.get_text(" ", strip=True)
 
-        # ABD vatandaşı/ikamet şartı varsa atla
+        # Liste metninde ABD şartı varsa detay sayfasına bile girmeden atla
         if any(k in block_text.lower() for k in exclude_keywords):
             continue
 
@@ -470,6 +491,17 @@ def fetch_ams_awards():
         dates = [d for d in parse_tr_dates(block_text) if d[:4] in target_years]
         if not dates:
             continue
+
+        # Detay sayfasını (paview.cgi) kontrol edip gizli ABD vatandaşlığı/vize şartlarını ele
+        detail_resp = fetch_url_with_retry(full_url, timeout=15)
+        if detail_resp:
+            detail_soup = BeautifulSoup(detail_resp.text, "html.parser")
+            for tag in detail_soup.find_all(["header", "nav", "footer"]):
+                tag.decompose()
+            detail_text = detail_soup.get_text(" ", strip=True).lower()
+            if any(k in detail_text for k in exclude_keywords):
+                print(f"AMS (elendi - ABD kısıtı): {title}")
+                continue
 
         seen.add(full_url)
         end_date = dates[-1]
@@ -489,7 +521,7 @@ def fetch_ams_awards():
 
     print(f"AMS Matematik Ödülleri: {len(results)} ayrı ödül çekildi.")
     return results
-
+    
 def load_manual_awards():
     if not os.path.exists(MANUAL_FILE):
         return []
@@ -514,13 +546,23 @@ def load_archived_awards():
 
 
 def main():
+    today_str = datetime.utcnow().strftime("%Y-%m-%d")
     archived = load_archived_awards()
-    fetched = fetch_tubitak_odul_portal() + fetch_tuseb_awards() + fetch_ams_awards()
+
+    ams_fetched = fetch_ams_awards()
+    fetched = fetch_tubitak_odul_portal() + fetch_tuseb_awards() + ams_fetched
     for source in AWARD_SOURCES:
         if source.get("hub"):
             fetched.extend(fetch_hub_awards(source))
         else:
             fetched.extend(fetch_award_source(source))
+
+    # AMS başarıyla çekildiyse, aktif eski AMS kayıtlarını arşivden temizle ki yeni filtreye takılanlar silinsin
+    if ams_fetched:
+        archived = [
+            a for a in archived
+            if not (a.get("kurum") == "AMS" and (a.get("bitis") or "") >= today_str)
+        ]
 
     manual = load_manual_awards()
 
@@ -528,12 +570,19 @@ def main():
     for item in archived + fetched + manual:
         merged[item["id"]] = item
 
-    final_list = list(merged.values())
+    # Eski geçmiş arşiv kayıtları dahil AMS burs/staj başlıklarını kesin olarak ele
+    final_list = [
+        item for item in merged.values()
+        if not (
+            item.get("kurum") == "AMS"
+            and any(k in f"{item.get('baslik', '')} {item.get('program_adi', '')}".lower() for k in AMS_EXCLUDE_TITLE_KEYWORDS)
+        )
+    ]
+
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(final_list, f, ensure_ascii=False, indent=2)
 
     print(f"Toplam {len(final_list)} akademik ödül {OUTPUT_FILE} dosyasına kaydedildi.")
-
 
 if __name__ == "__main__":
     main()

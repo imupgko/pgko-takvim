@@ -140,36 +140,6 @@
     "url": "https://www.ams.org/prizes-awards/paview.cgi?parent_id=53"
   },
   {
-    "id": "odul-ams-stefan-bergman-fellowship",
-    "kurum": "AMS",
-    "baslik": "AMS - Stefan Bergman Fellowship",
-    "program_adi": "Stefan Bergman Fellowship",
-    "surekli_acik": false,
-    "baslangic": "2027-07-15",
-    "bitis": "2027-10-05",
-    "url": "https://www.ams.org/prizes-awards/paview.cgi?parent_id=55"
-  },
-  {
-    "id": "odul-ams-joan-and-joseph-birman-fellowship-f",
-    "kurum": "AMS",
-    "baslik": "AMS - Joan and Joseph Birman Fellowship for the Advancement of Women Scholars",
-    "program_adi": "Joan and Joseph Birman Fellowship for the Advancement of Women Scholars",
-    "surekli_acik": false,
-    "baslangic": "2027-07-15",
-    "bitis": "2027-10-05",
-    "url": "https://www.ams.org/prizes-awards/paview.cgi?parent_id=42"
-  },
-  {
-    "id": "odul-ams-centennial-fellowship",
-    "kurum": "AMS",
-    "baslik": "AMS - Centennial Fellowship",
-    "program_adi": "Centennial Fellowship",
-    "surekli_acik": false,
-    "baslangic": "2027-07-15",
-    "bitis": "2027-10-05",
-    "url": "https://www.ams.org/prizes-awards/paview.cgi?parent_id=11"
-  },
-  {
     "id": "odul-ams-chevalley-prize-in-lie-theory",
     "kurum": "AMS",
     "baslik": "AMS - Chevalley Prize in Lie Theory",
@@ -180,16 +150,6 @@
     "url": "https://www.ams.org/prizes-awards/paview.cgi?parent_id=12"
   },
   {
-    "id": "odul-ams-claytor-gilmer-fellowship",
-    "kurum": "AMS",
-    "baslik": "AMS - Claytor-Gilmer Fellowship",
-    "program_adi": "Claytor-Gilmer Fellowship",
-    "surekli_acik": false,
-    "baslangic": "2027-07-15",
-    "bitis": "2027-10-05",
-    "url": "https://www.ams.org/prizes-awards/paview.cgi?parent_id=50"
-  },
-  {
     "id": "odul-ams-levi-l-conant-prize",
     "kurum": "AMS",
     "baslik": "AMS - Levi L. Conant Prize",
@@ -198,16 +158,6 @@
     "baslangic": "2027-02-01",
     "bitis": "2027-05-31",
     "url": "https://www.ams.org/prizes-awards/paview.cgi?parent_id=29"
-  },
-  {
-    "id": "odul-ams-ams-congressional-fellowship",
-    "kurum": "AMS",
-    "baslik": "AMS - AMS Congressional Fellowship",
-    "program_adi": "AMS Congressional Fellowship",
-    "surekli_acik": false,
-    "baslangic": "2026-09-02",
-    "bitis": "2027-02-01",
-    "url": "https://www.ams.org/prizes-awards/paview.cgi?parent_id=43"
   },
   {
     "id": "odul-ams-award-for-distinguished-public-serv",
@@ -278,16 +228,6 @@
     "baslangic": "2027-06-10",
     "bitis": "2027-07-31",
     "url": "https://www.ams.org/prizes-awards/paview.cgi?parent_id=64"
-  },
-  {
-    "id": "odul-ams-ams-mass-media-fellowship",
-    "kurum": "AMS",
-    "baslik": "AMS - AMS Mass Media Fellowship",
-    "program_adi": "AMS Mass Media Fellowship",
-    "surekli_acik": false,
-    "baslangic": "2026-10-01",
-    "bitis": "2027-01-04",
-    "url": "https://www.ams.org/prizes-awards/paview.cgi?parent_id=44"
   },
   {
     "id": "odul-ams-the-milestone-prize-for-foundationa",

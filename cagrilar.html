@@ -195,6 +195,21 @@
       }
     }
 
+    function getDefaultWindowRange() {
+      const now = new Date();
+      return {
+        start: new Date(now.getFullYear(), now.getMonth() - 2, now.getDate()),
+        end: new Date(now.getFullYear(), now.getMonth() + 4, now.getDate())
+      };
+    }
+
+    function setDefaultWindow(animate = false) {
+      if (!timeline) return;
+      const { start, end } = getDefaultWindowRange();
+      timeline.setWindow(start, end, { animation: animate });
+      updateAlwaysOpenItems();
+    }
+
     function renderFilteredData() {
       const onlyOpen = document.getElementById("sadeceAcik").checked;
       const today = new Date();
@@ -233,7 +248,17 @@
       itemsDataSet.add(visItems);
 
       if (timeline && visItems.length > 0) {
-        timeline.fit({ animation: false });
+        const { start: winStart, end: winEnd } = getDefaultWindowRange();
+        const datedItems = visItems.filter(item => !item.surekli_acik);
+        const hasNearCall = datedItems.length === 0 || datedItems.some(
+          item => new Date(item.start) <= winEnd && new Date(item.end) >= winStart
+        );
+
+        if (onlyOpen && hasNearCall) {
+          timeline.setWindow(winStart, winEnd, { animation: false });
+        } else {
+          timeline.fit({ animation: false });
+        }
         updateAlwaysOpenItems();
 
         setTimeout(() => {
@@ -305,7 +330,7 @@
     document.getElementById("sadeceAcik").addEventListener("change", renderFilteredData);
 
     document.getElementById("btnBugun").addEventListener("click", () => {
-      if (timeline) timeline.moveTo(new Date(), { animation: true });
+      setDefaultWindow(true);
     });
 
     document.getElementById("btnYil").addEventListener("click", () => {

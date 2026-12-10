@@ -2782,6 +2782,15 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cid-2027-01-01"
   },
   {
+    "id": "ab-HORIZON-WIDERA-2027-05-ERA-03",
+    "kurum": "AB",
+    "baslik": "HORIZON-WIDERA-2027-05-ERA-03",
+    "program_adi": "Pillar III: Science comes to town 2029",
+    "baslangic": "2026-12-08",
+    "bitis": "2027-03-11",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-05-era-03"
+  },
+  {
     "id": "ab-HORIZON-WIDERA-2027-05-ERA-04",
     "kurum": "AB",
     "baslik": "HORIZON-WIDERA-2027-05-ERA-04",
@@ -2816,15 +2825,6 @@
     "baslangic": "2026-12-08",
     "bitis": "2027-03-11",
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-05-era-01"
-  },
-  {
-    "id": "ab-HORIZON-WIDERA-2027-05-ERA-03",
-    "kurum": "AB",
-    "baslik": "HORIZON-WIDERA-2027-05-ERA-03",
-    "program_adi": "Pillar III: Science comes to town 2029",
-    "baslangic": "2026-12-08",
-    "bitis": "2027-03-11",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-05-era-03"
   },
   {
     "id": "ab-ERASMUS-SPORT-2027-SNCESE",

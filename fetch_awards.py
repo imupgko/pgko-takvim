@@ -49,7 +49,18 @@ AWARD_SOURCES = [
     {"kurum": "Diğer", "ad": "İlim Yayma Ödülleri", "url": "https://www.ilimyaymaodulleri.org/", "hub": True, "keywords": ["başvuru", "basvuru", "takvim", "duyuru"], "allow_domain": True},
     {"kurum": "Diğer", "ad": "Elginkan Vakfı Ödülleri", "url": "https://www.elginkanvakfi.org.tr/", "hub": True, "keywords": ["ödül", "odul", "teknoloji", "başvuru", "basvuru"], "allow_domain": True},
     {"kurum": "Diğer", "ad": "TGC Sedat Simavi Ödülleri", "url": "https://www.tgc.org.tr/oduller/sedat-simavi-odulleri.html", "hub": True, "keywords": ["simavi"], "allow_domain": True},
-    {"kurum": "Diğer", "ad": "EIC & EIT European Prize for Women Innovators", "url": "https://eic.ec.europa.eu/eic-prizes/european-prize-women-innovators-powered-eic-eit_en", "hub": True, "keywords": ["women-innovators", "apply", "rules", "contest", "edition"], "allow_domain": True},
+    {
+        "kurum": "Diğer",
+        "ad": "EIC & EIT European Prize for Women Innovators",
+        "url": "https://eic.ec.europa.eu/eic-prizes/european-prize-women-innovators-powered-eic-eit_en",
+        "hub": True,
+        "keywords": ["women-innovators"],
+        "exclude_keywords": [
+            "call for expressions of interest",
+            "citizens of one of the member states",
+        ],
+        "allow_domain": True,
+    },
     {"kurum": "Diğer", "ad": "TÜRKPATENT ISIF Uluslararası Buluş Ödülleri", "url": "https://isif.turkpatent.gov.tr/", "hub": True, "keywords": ["apply", "başvuru", "basvuru"], "allow_domain": True},
     {"kurum": "Diğer", "ad": "IEEE Türkiye Bilim Ödülleri", "url": "https://www.ieee.org.tr/ieee-turkiye-bilim-odulleri/", "hub": True, "keywords": ["ödül", "odul", "başvuru", "basvuru"], "allow_domain": True},
     {"kurum": "Diğer", "ad": "IEEE Türkiye Duyurular", "url": "https://www.ieee.org.tr/", "hub": True, "keywords": ["ödül", "odul"], "allow_domain": True},
@@ -148,7 +159,11 @@ def fetch_award_source(source):
         href = a["href"]
         combined = f"{text} {href}".lower()
 
-        news_words = ("sahibi", "kazanan", "tören", "seçildi", "layık görüldü", "winner", "recipient")
+        news_words = (
+            "sahibi", "kazanan", "tören", "seçildi", "layık görüldü",
+            "winner", "recipient", "expressions-interest", "expressions of interest",
+            "president", "board", "vacancy", "recruitment", "career",
+        )
         if any(y in combined for y in target_years) and not any(w in combined for w in news_words):
             full_url = urljoin(page_url, href)
             if full_url not in seen_urls and full_url.rstrip("/") != page_url.rstrip("/"):
@@ -174,6 +189,9 @@ def fetch_award_source(source):
             for tag in d_soup.find_all(["header", "nav", "footer"]):
                 tag.decompose()
             d_text = d_soup.get_text(" ", strip=True)
+            if exclude_keywords and any(k in d_text.lower() for k in exclude_keywords):
+                print(f"{ad} ({detail_url}): Hariç tutma filtresiyle elendi.")
+                continue
             if not any(k in d_text.lower() for k in ("başvuru", "application", "nomination", "deadline", "son tarih")):
                 continue
             dates = parse_tr_dates(d_text)
@@ -570,14 +588,30 @@ def main():
     for item in archived + fetched + manual:
         merged[item["id"]] = item
 
-    # Eski geçmiş arşiv kayıtları dahil AMS burs/staj başlıklarını kesin olarak ele
-    final_list = [
-        item for item in merged.values()
-        if not (
-            item.get("kurum") == "AMS"
-            and any(k in f"{item.get('baslik', '')} {item.get('program_adi', '')}".lower() for k in AMS_EXCLUDE_TITLE_KEYWORDS)
-        )
-    ]
+    global_exclude_keywords = (
+        "expressions-interest",
+        "expressions of interest",
+        "president of the",
+        "eic-board",
+        "vacancy",
+        "recruitment",
+    )
+
+    # Eski arşiv kayıtları dahil AMS burs/staj başlıklarını ve atama/ilan sızıntılarını kesin olarak ele
+    final_list = []
+    for item in merged.values():
+        combined_text = f"{item.get('baslik', '')} {item.get('program_adi', '')} {item.get('url', '')}".lower()
+
+        if item.get("kurum") == "AMS" and any(k in combined_text for k in AMS_EXCLUDE_TITLE_KEYWORDS):
+            continue
+        if any(k in combined_text for k in global_exclude_keywords):
+            continue
+
+        for field in ("baslik", "program_adi"):
+            if item.get(field):
+                item[field] = re.sub(r"\s*\.(pdf|docx?|xlsx?)$", "", item[field], flags=re.IGNORECASE).strip()
+
+        final_list.append(item)
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         json.dump(final_list, f, ensure_ascii=False, indent=2)

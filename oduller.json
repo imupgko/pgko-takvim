@@ -368,5 +368,25 @@
     "baslangic": "2027-02-01",
     "bitis": "2027-05-31",
     "url": "https://www.ams.org/prizes-awards/paview.cgi?parent_id=33"
+  },
+  {
+    "id": "odul-diğer-tion-council-eic-board-2026-en",
+    "kurum": "Diğer",
+    "baslik": "EIC & EIT European Prize for Women Innovators - Apply to become the next  (More information and applicati)",
+    "program_adi": "EIC & EIT European Prize for Women Innovators - Apply to become the next  - More information and application procedure",
+    "surekli_acik": false,
+    "baslangic": "2026-12-10",
+    "bitis": "2027-06-01",
+    "url": "https://eic.ec.europa.eu/call-expressions-interest-selection-president-european-innovation-council-eic-board-2026_en"
+  },
+  {
+    "id": "odul-diğer-ieee-t-rkiye-duyurular-ieee-t-rkiye",
+    "kurum": "Diğer",
+    "baslik": "IEEE Türkiye Duyurular - IEEE Türkiye Bilim Ödülle",
+    "program_adi": "IEEE Türkiye Duyurular - IEEE Türkiye Bilim Ödülle",
+    "surekli_acik": false,
+    "baslangic": "2026-12-10",
+    "bitis": "2026-12-26",
+    "url": "https://www.ieee.org.tr/ieee-turkiye-bilim-odulleri-toreni-2026-duyurusu"
   }
 ]

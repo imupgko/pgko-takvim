@@ -28,26 +28,90 @@ MONTHS_MAP = {
     "september": "09", "october": "10", "november": "11", "december": "12",
 }
 
-# Takip edilecek tüm akademik ödül kaynakları
+# URL, link metni veya başlıkta geçerse kesinlikle elenecek ifadeler (normalize edilmiş)
+NON_CALL_URL_TITLE_KEYWORDS = (
+    "toren",
+    "kazanan",
+    "sahipleri",
+    "sahibi",
+    "secildi",
+    "layik goruldu",
+    "sonuclari",
+    "sonuclandi",
+    "winner",
+    "recipient",
+    "laureate",
+    "awardee",
+    "ceremony",
+    "expressions-interest",
+    "expressions of interest",
+    "president-european",
+    "president of the",
+    "eic-board",
+    "vacancy",
+    "recruitment",
+    "career",
+    "akademik-takvim",
+    "akademik takvim",
+)
+
+# Sayfanın ilk 600 karakterlik giriş metninde geçerse haber/tören duyurusu sayılacak ifadeler
+NON_CALL_BODY_OPENING_KEYWORDS = (
+    "odul toreni",
+    "odulleri toreni",
+    "odul kazanan",
+    "odul almaya hak kazanan",
+    "odul sahipleri",
+    "sahiplerini buldu",
+    "layik goruldu",
+    "tebrik eder",
+    "torenimize",
+    "call for expressions of interest",
+)
+
+# Bir sayfanın gerçekten başvuru çağrısı sayılması için metinde en az birinin geçmesi gereken kelimeler
+APPLICATION_KEYWORDS = (
+    "basvuru",
+    "application",
+    "nomination",
+    "deadline",
+    "son tarih",
+    "apply now",
+    "how to apply",
+    "aday gosterme",
+    "adaylik",
+)
+
+AMS_EXCLUDE_TITLE_KEYWORDS = (
+    "fellowship",
+    "internship",
+    "scholarship",
+    "travel grant",
+    "mass media",
+    "congressional",
+    "summer program",
+)
+
+# Takip edilecek tüm akademik ödül kaynakları (daraltılmış güvenli anahtar kelimelerle)
 AWARD_SOURCES = [
     # TÜBA
     {"kurum": "TÜBA", "ad": "TÜBA Ödülleri", "url": "https://www.tuba.gov.tr/tr/tuba-odulleri", "hub": True},
     # TÜBİTAK
     {"kurum": "TÜBİTAK", "ad": "TÜBİTAK Kurumsal Ödüller", "url": "https://tubitak.gov.tr/tr/kurumsal/oduller", "hub": True},
-    {"kurum": "TÜBİTAK", "ad": "TÜBİTAK Bilim ve Toplum Ödülleri", "url": "https://tubitak.gov.tr/tr/destekler/bilim-toplum", "hub": True, "keywords": ["ödül", "odul"]},
+    {"kurum": "TÜBİTAK", "ad": "TÜBİTAK Bilim ve Toplum Ödülleri", "url": "https://tubitak.gov.tr/tr/destekler/bilim-toplum", "hub": True, "keywords": ["odul"]},
     # YÖK
     {"kurum": "YÖK", "ad": "YÖK Üstün Başarı Ödülleri", "url": "https://proje.yok.gov.tr/tr/page/621"},
     # BAGEP
     {"kurum": "BAGEP", "ad": "Bilim Akademisi BAGEP Ödülleri", "url": "https://bilimakademisi.org/bagep/"},
-    
+
     # Diğer Vakıf ve Kurum Ödülleri
     {"kurum": "Diğer", "ad": "L'Oréal-UNESCO Türkiye Ulusal Programı", "url": "https://www.forwomeninscience.com/authority/turkey---national-program", "hub": True, "keywords": ["discover", "know more", "challenge", "apply"], "allow_domain": True},
     {"kurum": "Diğer", "ad": "L'Oréal-UNESCO Uluslararası Ödülleri", "url": "https://www.forwomeninscience.com/authority/international-awards", "hub": True, "keywords": ["discover", "know more", "challenge", "apply"], "allow_domain": True},
     {"kurum": "Diğer", "ad": "ODTÜ Parlar Vakfı Ödülleri", "url": "https://parlar.org.tr/sayfa-odul-basvurulari-10"},
-    {"kurum": "Diğer", "ad": "ODTÜ Parlar Duyurular", "url": "https://parlar.org.tr/duyurular", "hub": True, "keywords": ["ödül", "odul", "başvuru", "basvuru"], "allow_domain": True},
-    {"kurum": "Diğer", "ad": "Rahmi M. Koç Bilim Madalyası", "url": "https://bilimmadalyasi.ku.edu.tr/", "hub": True, "keywords": ["başvuru", "basvuru", "aday", "nomination", "apply", "takvim", "calendar"], "allow_domain": True},
-    {"kurum": "Diğer", "ad": "İlim Yayma Ödülleri", "url": "https://www.ilimyaymaodulleri.org/", "hub": True, "keywords": ["başvuru", "basvuru", "takvim", "duyuru"], "allow_domain": True},
-    {"kurum": "Diğer", "ad": "Elginkan Vakfı Ödülleri", "url": "https://www.elginkanvakfi.org.tr/", "hub": True, "keywords": ["ödül", "odul", "teknoloji", "başvuru", "basvuru"], "allow_domain": True},
+    {"kurum": "Diğer", "ad": "ODTÜ Parlar Duyurular", "url": "https://parlar.org.tr/duyurular", "hub": True, "keywords": ["odul"], "allow_domain": True},
+    {"kurum": "Diğer", "ad": "Rahmi M. Koç Bilim Madalyası", "url": "https://bilimmadalyasi.ku.edu.tr/", "hub": True, "keywords": ["basvuru", "aday", "nomination", "apply", "takvim", "calendar"], "allow_domain": True},
+    {"kurum": "Diğer", "ad": "İlim Yayma Ödülleri", "url": "https://www.ilimyaymaodulleri.org/", "hub": True, "keywords": ["basvuru", "takvim", "duyuru"], "allow_domain": True},
+    {"kurum": "Diğer", "ad": "Elginkan Vakfı Ödülleri", "url": "https://www.elginkanvakfi.org.tr/", "hub": True, "keywords": ["odul"], "allow_domain": True},
     {"kurum": "Diğer", "ad": "TGC Sedat Simavi Ödülleri", "url": "https://www.tgc.org.tr/oduller/sedat-simavi-odulleri.html", "hub": True, "keywords": ["simavi"], "allow_domain": True},
     {
         "kurum": "Diğer",
@@ -61,12 +125,51 @@ AWARD_SOURCES = [
         ],
         "allow_domain": True,
     },
-    {"kurum": "Diğer", "ad": "TÜRKPATENT ISIF Uluslararası Buluş Ödülleri", "url": "https://isif.turkpatent.gov.tr/", "hub": True, "keywords": ["apply", "başvuru", "basvuru"], "allow_domain": True},
-    {"kurum": "Diğer", "ad": "IEEE Türkiye Bilim Ödülleri", "url": "https://www.ieee.org.tr/ieee-turkiye-bilim-odulleri/", "hub": True, "keywords": ["ödül", "odul", "başvuru", "basvuru"], "allow_domain": True},
-    {"kurum": "Diğer", "ad": "IEEE Türkiye Duyurular", "url": "https://www.ieee.org.tr/", "hub": True, "keywords": ["ödül", "odul"], "allow_domain": True},
-    {"kurum": "Diğer", "ad": "Kadir Has Ödülleri", "url": "https://www.khas.edu.tr/kadir-has-odulleri/", "hub": True, "keywords": ["başvuru", "basvuru", "aday", "ödül", "odul", "takvim"], "allow_domain": True},
-    {"kurum": "Diğer", "ad": "Kadir Has Ödülleri Portalı", "url": "https://odul.khas.edu.tr/"},    
+    {"kurum": "Diğer", "ad": "TÜRKPATENT ISIF Uluslararası Buluş Ödülleri", "url": "https://isif.turkpatent.gov.tr/", "hub": True, "keywords": ["apply", "basvuru"], "allow_domain": True},
+    {"kurum": "Diğer", "ad": "IEEE Türkiye Bilim Ödülleri", "url": "https://www.ieee.org.tr/ieee-turkiye-bilim-odulleri/", "hub": True, "keywords": ["odul"], "allow_domain": True},
+    {"kurum": "Diğer", "ad": "IEEE Türkiye Duyurular", "url": "https://www.ieee.org.tr/", "hub": True, "keywords": ["odul"], "allow_domain": True},
+    {"kurum": "Diğer", "ad": "Kadir Has Ödülleri", "url": "https://www.khas.edu.tr/kadir-has-odulleri/", "hub": True, "keywords": ["odul"], "allow_domain": True},
+    {"kurum": "Diğer", "ad": "Kadir Has Ödülleri Portalı", "url": "https://odul.khas.edu.tr/"},
 ]
+
+
+def normalize_text(text):
+    """Türkçe/İngilizce büyük-küçük harf ve aksan farklarını kaldırarak karşılaştırma metni üretir."""
+    s = (text or "").replace("İ", "i").replace("I", "i").lower().replace("\u0307", "")
+    return s.translate(str.maketrans("çğıöşü", "cgiosu"))
+
+
+def is_non_call_link(text, url=""):
+    combined = normalize_text(f"{text} {url}")
+    return any(k in combined for k in NON_CALL_URL_TITLE_KEYWORDS)
+
+
+def is_valid_application_page(title, url, body_text, exclude_keywords=None):
+    """Sayfanın tören/kazanan duyurusu veya hariç tutulan ilan değil, gerçek bir başvuru sayfası olduğunu doğrular."""
+    if is_non_call_link(title, url):
+        return False
+
+    norm_body = normalize_text(body_text)
+
+    if exclude_keywords and any(normalize_text(k) in norm_body for k in exclude_keywords):
+        return False
+
+    # Giriş metninde açıkça tören/kazanan ilanı geçiyorsa ele
+    opening = norm_body[:600]
+    if any(k in opening for k in NON_CALL_BODY_OPENING_KEYWORDS):
+        return False
+
+    # Sayfada başvuru/adaylık ile ilgili en az bir ifade bulunmalı
+    if not any(k in norm_body for k in APPLICATION_KEYWORDS):
+        return False
+
+    return True
+
+
+def clean_soup(soup):
+    for tag in soup.find_all(["header", "nav", "footer", "aside", "script", "style"]):
+        tag.decompose()
+    return soup
 
 
 def parse_tr_dates(text):
@@ -79,7 +182,7 @@ def parse_tr_dates(text):
         except ValueError:
             continue
 
-    lower_text = text.lower()
+    lower_text = text.replace("İ", "i").lower().replace("\u0307", "")
     month_pattern = "|".join(MONTHS_MAP.keys())
 
     # "15 Mayıs 2026" veya "15 May 2026"
@@ -99,16 +202,31 @@ def parse_tr_dates(text):
     return sorted(found)
 
 
+def extract_deadline_from_text(text, fallback_dates):
+    """Metinde açıkça 'son başvuru / deadline / closing' etiketiyle verilen tarihi tören tarihinden ayırır."""
+    patterns = [
+        r"(?:son\s+ba[şs]vuru(?:\s+tarihi)?|deadline|closing\s+(?:date|of\s+the\s+call))\s*[:\-–]?\s*([^\n.;]{4,45})",
+        r"([A-Za-z]+\s+\d{1,2},?\s+20\d{2})\s*(?:closing\s+of\s+the\s+call|deadline|son\s+ba[şs]vuru)",
+    ]
+    for pat in patterns:
+        match = re.search(pat, text, re.I)
+        if match:
+            c_dates = [d for d in parse_tr_dates(match.group(1)) if d in fallback_dates]
+            if c_dates:
+                return c_dates[0]
+    return fallback_dates[-1]
+
+
 def extract_dates_from_pdf(pdf_url):
     try:
         resp = requests.get(pdf_url, headers=HEADERS, timeout=25, verify=False)
         resp.raise_for_status()
         reader = PdfReader(BytesIO(resp.content))
         text = " ".join((page.extract_text() or "") for page in reader.pages[:2])
-        return parse_tr_dates(text)
+        return parse_tr_dates(text), text
     except Exception as e:
         print(f"PDF okuma hatası ({pdf_url}): {e}")
-        return []
+        return [], ""
 
 
 def fetch_url_with_retry(url, timeout=30):
@@ -130,6 +248,11 @@ def fetch_award_source(source):
     kurum = source["kurum"]
     ad = source["ad"]
     page_url = source["url"]
+    exclude_keywords = source.get("exclude_keywords")
+
+    if is_non_call_link(ad, page_url):
+        print(f"{ad}: Tören/haber/ilan filtresiyle baştan elendi.")
+        return []
 
     current_year = datetime.utcnow().year
     target_years = [str(current_year), str(current_year + 1)]
@@ -140,59 +263,62 @@ def fetch_award_source(source):
     if resp is None:
         return []
 
-    soup = BeautifulSoup(resp.text, "html.parser")
-    for tag in soup.find_all(["header", "nav", "footer"]):
-        tag.decompose()
+    soup = clean_soup(BeautifulSoup(resp.text, "html.parser"))
 
-    # --- YENİ 1: Buton metni ("To know more about it" vb.) yerine gerçek H1 başlığını al ---
-    generic_texts = ("to know more", "detaylı bilgi", "tıklay", "read more", "more info")
-    if any(g in ad.lower() for g in generic_texts) and soup.find("h1"):
-        h1_text = soup.find("h1").get_text(" ", strip=True)
-        if len(h1_text) > 5:
-            ad = f"{ad.split(' - ')[0]} - {h1_text[:55]}"
+    h1_tag = soup.find("h1")
+    h1_text = h1_tag.get_text(" ", strip=True) if h1_tag else ""
 
-    # 1. Aşama: Sayfa içinde güncel/gelecek yıl içeren alt linkleri keşfet
+    # H1 başlığı tören/kazanan duyurusuysa bu sayfayı komple atla
+    if h1_text and is_non_call_link(h1_text, page_url):
+        print(f"{ad} ({h1_text}): Tören/kazanan duyurusu (elendi).")
+        return []
+
+    # Buton metni ("To know more about it" vb.) yerine gerçek H1 başlığını al
+    generic_texts = ("to know more", "detayli bilgi", "tiklay", "read more", "more info")
+    if h1_text and len(h1_text) > 5 and any(g in normalize_text(ad) for g in generic_texts):
+        ad = f"{ad.split(' - ')[0]} - {h1_text[:55]}"
+
+    page_domain = urlparse(page_url).netloc
+
+    # 1. Aşama: Sayfa içinde güncel/gelecek yıl içeren, aynı alan adındaki alt linkleri keşfet
     yearly_links = []
     seen_urls = set()
     for a in soup.find_all("a", href=True):
         text = " ".join(a.get_text(" ", strip=True).split())
         href = a["href"]
-        combined = f"{text} {href}".lower()
+        full_url = urljoin(page_url, href).split("#")[0]
 
-        news_words = (
-            "sahibi", "kazanan", "tören", "seçildi", "layık görüldü",
-            "winner", "recipient", "expressions-interest", "expressions of interest",
-            "president", "board", "vacancy", "recruitment", "career",
-        )
-        if any(y in combined for y in target_years) and not any(w in combined for w in news_words):
-            full_url = urljoin(page_url, href)
+        if urlparse(full_url).netloc != page_domain:
+            continue
+        if is_non_call_link(text, full_url):
+            continue
+
+        combined = normalize_text(f"{text} {href}")
+        if any(y in combined for y in target_years):
             if full_url not in seen_urls and full_url.rstrip("/") != page_url.rstrip("/"):
                 seen_urls.add(full_url)
                 yearly_links.append((text or ad, full_url))
 
-    # Hariç tutma (exclude_keywords) kontrolü
-    exclude_keywords = source.get("exclude_keywords")
     main_text = soup.get_text(" ", strip=True)
-    if exclude_keywords and any(k in main_text.lower() for k in exclude_keywords):
-        print(f"{ad}: Uluslararası başvuruya kapalı (filtreyle elendi).")
+    if exclude_keywords and any(normalize_text(k) in normalize_text(main_text) for k in exclude_keywords):
+        print(f"{ad}: Hariç tutma filtresiyle elendi.")
         return []
 
     # 2. Aşama: Alt link varsa içlerinden tarih çek
     for link_text, detail_url in yearly_links[:4]:
         if detail_url.lower().endswith(".pdf"):
-            dates = extract_dates_from_pdf(detail_url)
+            dates, d_text = extract_dates_from_pdf(detail_url)
+            if not is_valid_application_page(link_text, detail_url, d_text, exclude_keywords):
+                continue
         else:
             d_resp = fetch_url_with_retry(detail_url, timeout=20)
             if not d_resp:
                 continue
-            d_soup = BeautifulSoup(d_resp.text, "html.parser")
-            for tag in d_soup.find_all(["header", "nav", "footer"]):
-                tag.decompose()
+            d_soup = clean_soup(BeautifulSoup(d_resp.text, "html.parser"))
+            d_h1 = d_soup.find("h1").get_text(" ", strip=True) if d_soup.find("h1") else ""
             d_text = d_soup.get_text(" ", strip=True)
-            if exclude_keywords and any(k in d_text.lower() for k in exclude_keywords):
-                print(f"{ad} ({detail_url}): Hariç tutma filtresiyle elendi.")
-                continue
-            if not any(k in d_text.lower() for k in ("başvuru", "application", "nomination", "deadline", "son tarih")):
+
+            if not is_valid_application_page(f"{link_text} {d_h1}", detail_url, d_text, exclude_keywords):
                 continue
             dates = parse_tr_dates(d_text)
 
@@ -200,8 +326,9 @@ def fetch_award_source(source):
         if not dates:
             continue
 
-        end_date = dates[-1]
-        start_date = dates[0] if len(dates) >= 2 else (today_str if today_str < end_date else end_date)
+        end_date = extract_deadline_from_text(d_text, dates)
+        earlier_dates = [d for d in dates if d < end_date]
+        start_date = earlier_dates[0] if earlier_dates else (today_str if today_str < end_date else end_date)
         slug = re.sub(r"[^a-zA-Z0-9]+", "-", detail_url.strip("/"))[-30:]
 
         results.append({
@@ -215,24 +342,13 @@ def fetch_award_source(source):
             "url": detail_url,
         })
 
-    # 3. Aşama: Alt linkten tarih çıkmadıysa doğrudan ana sayfanın kendi metnindeki tarihleri kontrol et
-    if not results:
+    # 3. Aşama: Alt linkten tarih çıkmadıysa, gerçek başvuru sayfası olması şartıyla ana sayfa metninden tarih çek
+    if not results and is_valid_application_page(f"{ad} {h1_text}", page_url, main_text, exclude_keywords):
         main_dates = [d for d in parse_tr_dates(main_text) if d[:4] in target_years]
         if main_dates:
-            end_date = main_dates[-1]
-
-            # --- YENİ 2: Kapanış tarihini (closing/deadline) final seçiminden ayır ---
-            closing_match = re.search(
-                r"([A-Za-z]+\s+\d{1,2},?\s+\d{4})\s*(?:closing of the call|deadline|son başvuru)",
-                main_text,
-                re.I,
-            )
-            if closing_match:
-                c_dates = parse_tr_dates(closing_match.group(1))
-                if c_dates:
-                    end_date = c_dates[0]
-
-            start_date = main_dates[0] if len(main_dates) >= 2 else (today_str if today_str < end_date else end_date)
+            end_date = extract_deadline_from_text(main_text, main_dates)
+            earlier_dates = [d for d in main_dates if d < end_date]
+            start_date = earlier_dates[0] if earlier_dates else (today_str if today_str < end_date else end_date)
             slug = re.sub(r"[^a-zA-Z0-9]+", "-", ad.lower())[:35]
             results.append({
                 "id": f"odul-{kurum.lower()}-{slug}",
@@ -248,6 +364,7 @@ def fetch_award_source(source):
     print(f"{ad}: {len(results)} kayıt bulundu.")
     return results
 
+
 def fetch_hub_awards(source):
     """Ana ödül sayfasını ve altındaki tüm ödül/program linklerini (3 katmanlı) tarar."""
     hub_url = source["url"].rstrip("/")
@@ -258,11 +375,8 @@ def fetch_hub_awards(source):
     if resp is None:
         return []
 
-    soup = BeautifulSoup(resp.text, "html.parser")
-    for tag in soup.find_all(["header", "nav", "footer"]):
-        tag.decompose()
+    soup = clean_soup(BeautifulSoup(resp.text, "html.parser"))
 
-    # Eğer URL .htm/.html ile bitiyorsa klasör yolunu baz al (örn. .../odulBasvurulari/)
     if hub_url.lower().endswith((".htm", ".html")):
         base_prefix = hub_url.rsplit("/", 1)[0] + "/"
     else:
@@ -271,14 +385,19 @@ def fetch_hub_awards(source):
     # 1. Katman: Alt ödül/program sayfalarını keşfet
     allow_domain = source.get("allow_domain", False)
     hub_domain = urlparse(hub_url).netloc
-    keywords = source.get("keywords")
+    keywords = [normalize_text(k) for k in (source.get("keywords") or [])]
     sub_pages = []
     seen = {hub_url}
+
     for a in soup.find_all("a", href=True):
         text = " ".join(a.get_text(" ", strip=True).split())
         full_url = urljoin(base_prefix, a["href"]).split("#")[0].rstrip("/")
 
-        if keywords and not any(k in f"{text} {full_url}".lower() for k in keywords):
+        # Tören, kazanan, sonuç veya atama ilanlarını daha hub seviyesinde ele
+        if is_non_call_link(text, full_url):
+            continue
+
+        if keywords and not any(k in normalize_text(f"{text} {full_url}") for k in keywords):
             continue
 
         valid_path = (urlparse(full_url).netloc == hub_domain) if allow_domain else full_url.startswith(base_prefix)
@@ -297,11 +416,12 @@ def fetch_hub_awards(source):
     for sub in sub_pages[:20]:
         results.extend(fetch_award_source(sub))
 
-    # Eğer alt sayfalardan kayıt çıkmadıysa ana sayfanın kendi içindeki tarihleri de kontrol et
+    # Alt sayfalardan kayıt çıkmadıysa ana sayfanın kendi içindeki tarihleri kontrol et
     if not results:
         results.extend(fetch_award_source(source))
 
     return results
+
 
 def fetch_tubitak_odul_portal():
     """oduller.tubitak.gov.tr portalındaki aktif ödül tablosunu okur (ARDEB-PBS ile aynı şablon)."""
@@ -319,7 +439,6 @@ def fetch_tubitak_odul_portal():
         print("TÜBİTAK Ödül Portalı: Tablo alanı bulunamadı.")
         return []
 
-    # 1. Durum: ARDEB-PBS tarzı data-* satırları varsa
     rows = panel.find_all("tr", attrs={"data-program-cagri-id": True})
     if rows:
         for row in rows:
@@ -344,7 +463,6 @@ def fetch_tubitak_odul_portal():
                 "url": detay_url,
             })
     else:
-        # 2. Durum: Standart <table> satırları varsa
         for idx, tr in enumerate(panel.select("table tbody tr")):
             cols = [td.get_text(" ", strip=True) for td in tr.find_all("td")]
             row_text = " ".join(cols)
@@ -369,6 +487,7 @@ def fetch_tubitak_odul_portal():
 
     print(f"TÜBİTAK Ödül Portalı: {len(results)} aktif çağrı bulundu.")
     return results
+
 
 def fetch_tuseb_awards():
     """TÜSEB TBYS API'sinden adında 'ödül' veya 'Aziz Sancar' geçen aktif/geçmiş ödül çağrılarını çeker."""
@@ -398,10 +517,9 @@ def fetch_tuseb_awards():
             for item in items:
                 kodu = (item.get("kodu") or "").strip()
                 konu = (item.get("konu") or "").strip()
-                combined = f"{kodu} {konu}".lower()
+                combined = normalize_text(f"{kodu} {konu}")
 
-                # Sadece ödül çağrılarını filtrele
-                if not any(k in combined for k in ["ödül", "odul", "aziz sancar"]):
+                if not any(k in combined for k in ("odul", "aziz sancar")):
                     continue
 
                 uid = f"odul-tuseb-{item.get('id') or kodu}"
@@ -429,16 +547,6 @@ def fetch_tuseb_awards():
 
     print(f"TÜSEB Ödülleri (TBYS): {len(results)} kayıt bulundu.")
     return results
-
-AMS_EXCLUDE_TITLE_KEYWORDS = (
-    "fellowship",
-    "internship",
-    "scholarship",
-    "travel grant",
-    "mass media",
-    "congressional",
-    "summer program",
-)
 
 
 def fetch_ams_awards():
@@ -481,7 +589,6 @@ def fetch_ams_awards():
         if not title or len(title) < 4 or "archive" in title_lower:
             continue
 
-        # Ödül değil burs/staj/hibe olan başlıkları baştan ele
         if any(k in title_lower for k in AMS_EXCLUDE_TITLE_KEYWORDS):
             continue
 
@@ -489,17 +596,14 @@ def fetch_ams_awards():
         if full_url in seen:
             continue
 
-        # Ödülün bulunduğu satır/paragraf bloğundaki metni al
         container = a.find_parent(["li", "tr", "p", "div"])
         block_text = container.get_text(" ", strip=True) if container else title
         if len(block_text) <= len(title) + 10 and container and container.parent:
             block_text = container.parent.get_text(" ", strip=True)
 
-        # Liste metninde ABD şartı varsa detay sayfasına bile girmeden atla
         if any(k in block_text.lower() for k in exclude_keywords):
             continue
 
-        # "February 1 - May 31, 2027" gibi aralıklarda ilk tarihe de yılı ekle
         block_text = re.sub(
             r"([A-Za-z]+\s+\d{1,2})\s*[-–—]\s*([A-Za-z]+\s+\d{1,2},?\s*(\d{4}))",
             r"\1, \3 - \2",
@@ -510,12 +614,9 @@ def fetch_ams_awards():
         if not dates:
             continue
 
-        # Detay sayfasını (paview.cgi) kontrol edip gizli ABD vatandaşlığı/vize şartlarını ele
         detail_resp = fetch_url_with_retry(full_url, timeout=15)
         if detail_resp:
-            detail_soup = BeautifulSoup(detail_resp.text, "html.parser")
-            for tag in detail_soup.find_all(["header", "nav", "footer"]):
-                tag.decompose()
+            detail_soup = clean_soup(BeautifulSoup(detail_resp.text, "html.parser"))
             detail_text = detail_soup.get_text(" ", strip=True).lower()
             if any(k in detail_text for k in exclude_keywords):
                 print(f"AMS (elendi - ABD kısıtı): {title}")
@@ -539,7 +640,8 @@ def fetch_ams_awards():
 
     print(f"AMS Matematik Ödülleri: {len(results)} ayrı ödül çekildi.")
     return results
-    
+
+
 def load_manual_awards():
     if not os.path.exists(MANUAL_FILE):
         return []
@@ -575,7 +677,7 @@ def main():
         else:
             fetched.extend(fetch_award_source(source))
 
-    # AMS başarıyla çekildiyse, aktif eski AMS kayıtlarını arşivden temizle ki yeni filtreye takılanlar silinsin
+    # AMS başarıyla çekildiyse, aktif eski AMS kayıtlarını arşivden temizle
     if ams_fetched:
         archived = [
             a for a in archived
@@ -584,28 +686,34 @@ def main():
 
     manual = load_manual_awards()
 
+    # ID bazlı birleştirme (Öncelik: Arşiv < Güncel < Manuel)
     merged = {}
     for item in archived + fetched + manual:
         merged[item["id"]] = item
 
-    global_exclude_keywords = (
-        "expressions-interest",
-        "expressions of interest",
-        "president of the",
-        "eic-board",
-        "vacancy",
-        "recruitment",
-    )
-
-    # Eski arşiv kayıtları dahil AMS burs/staj başlıklarını ve atama/ilan sızıntılarını kesin olarak ele
+    # Genel temizlik, tören/kazanan/atama elemesi ve URL bazlı mükerrer engelleme
     final_list = []
+    seen_urls = set()
     for item in merged.values():
-        combined_text = f"{item.get('baslik', '')} {item.get('program_adi', '')} {item.get('url', '')}".lower()
+        combined_norm = normalize_text(
+            f"{item.get('baslik', '')} {item.get('program_adi', '')} {item.get('url', '')}"
+        )
 
-        if item.get("kurum") == "AMS" and any(k in combined_text for k in AMS_EXCLUDE_TITLE_KEYWORDS):
+        if item.get("kurum") == "AMS" and any(k in combined_norm for k in AMS_EXCLUDE_TITLE_KEYWORDS):
             continue
-        if any(k in combined_text for k in global_exclude_keywords):
+        if any(k in combined_norm for k in NON_CALL_URL_TITLE_KEYWORDS):
             continue
+
+        norm_url = (item.get("url") or "").strip().rstrip("/").lower()
+        # Portal ana URL'sini paylaşan (TÜSEB TBYS / TÜBİTAK Portal gibi) çoklu kayıtları ezme
+        is_shared_portal = norm_url in (
+            "https://tbys.tuseb.gov.tr",
+            "https://oduller.tubitak.gov.tr/odulbasvurulari/odulbasvurulari.htm",
+        )
+        if norm_url and not is_shared_portal:
+            if norm_url in seen_urls:
+                continue
+            seen_urls.add(norm_url)
 
         for field in ("baslik", "program_adi"):
             if item.get(field):
@@ -617,6 +725,7 @@ def main():
         json.dump(final_list, f, ensure_ascii=False, indent=2)
 
     print(f"Toplam {len(final_list)} akademik ödül {OUTPUT_FILE} dosyasına kaydedildi.")
+
 
 if __name__ == "__main__":
     main()

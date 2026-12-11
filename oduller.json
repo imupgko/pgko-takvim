@@ -342,8 +342,8 @@
   {
     "id": "odul-diğer-l-or-al-unesco-uluslararas-d-lleri-",
     "kurum": "Diğer",
-    "baslik": "L'Oréal-UNESCO Uluslararası Ödülleri - International Awards in Physical Sciences, Mathematics ",
-    "program_adi": "L'Oréal-UNESCO Uluslararası Ödülleri - International Awards in Physical Sciences, Mathematics ",
+    "baslik": "L'Oréal-UNESCO Uluslararası Ödülleri - International Awards in Physical Sciences, Mathematics",
+    "program_adi": "L'Oréal-UNESCO Uluslararası Ödülleri - International Awards in Physical Sciences, Mathematics",
     "surekli_acik": false,
     "baslangic": "2026-04-06",
     "bitis": "2026-07-05",
@@ -368,16 +368,6 @@
     "baslangic": "2027-02-01",
     "bitis": "2027-05-31",
     "url": "https://www.ams.org/prizes-awards/paview.cgi?parent_id=33"
-  },
-  {
-    "id": "odul-diğer-tion-council-eic-board-2026-en",
-    "kurum": "Diğer",
-    "baslik": "EIC & EIT European Prize for Women Innovators - Apply to become the next  (More information and applicati)",
-    "program_adi": "EIC & EIT European Prize for Women Innovators - Apply to become the next  - More information and application procedure",
-    "surekli_acik": false,
-    "baslangic": "2026-12-10",
-    "bitis": "2027-06-01",
-    "url": "https://eic.ec.europa.eu/call-expressions-interest-selection-president-european-innovation-council-eic-board-2026_en"
   },
   {
     "id": "odul-diğer-ieee-t-rkiye-duyurular-ieee-t-rkiye",

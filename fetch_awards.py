@@ -203,18 +203,53 @@ def parse_tr_dates(text):
 
 
 def extract_deadline_from_text(text, fallback_dates):
-    """Metinde açıkça 'son başvuru / deadline / closing' etiketiyle verilen tarihi tören tarihinden ayırır."""
+    """Metinde açıkça 'son başvuru / deadline / closing' etiketiyle verilen tarihi tören veya jüri tarihinden ayırır."""
+    clean_text = text.replace("İ", "i").lower().replace("\u0307", "")
+    month_pat = "|".join(MONTHS_MAP.keys())
+    date_pat = (
+        rf"(?:\b\d{{1,2}}[./]\d{{1,2}}[./]20\d{{2}}\b"
+        rf"|\b\d{{1,2}}\s+(?:{month_pat})\s+20\d{{2}}\b"
+        rf"|\b(?:{month_pat})\s+\d{{1,2}},?\s+20\d{{2}}\b)"
+    )
+
     patterns = [
-        r"(?:son\s+ba[şs]vuru(?:\s+tarihi)?|deadline|closing\s+(?:date|of\s+the\s+call))\s*[:\-–]?\s*([^\n.;]{4,45})",
-        r"([A-Za-z]+\s+\d{1,2},?\s+20\d{2})\s*(?:closing\s+of\s+the\s+call|deadline|son\s+ba[şs]vuru)",
+        # 1. Önce etiketin hemen ÖNÜNDEKİ tarihe bak (örn. "July 5, 2026 Closing of the call")
+        rf"({date_pat})\s*[\-–:,\s]{{0,15}}(?:closing\s+of\s+the\s+call|closing\s+date|application\s+deadline|deadline|son\s+ba[şs]vuru(?:\s+tarihi)?)",
+        # 2. Sonra etiketin hemen SONRASINDAKİ tarihe bak (araya başka kelimeler girmeden)
+        rf"(?:son\s+ba[şs]vuru(?:\s+tarihi)?|application\s+deadline|closing\s+date|closing\s+of\s+the\s+call|deadline)\s*[:\-–]?\s*({date_pat})",
     ]
+
+    chosen_date = None
     for pat in patterns:
-        match = re.search(pat, text, re.I)
+        match = re.search(pat, clean_text, re.I)
         if match:
             c_dates = [d for d in parse_tr_dates(match.group(1)) if d in fallback_dates]
             if c_dates:
-                return c_dates[0]
-    return fallback_dates[-1]
+                chosen_date = c_dates[0]
+                break
+
+    if not chosen_date:
+        chosen_date = fallback_dates[-1]
+
+    # Sayfada başvurunun kapandığı açıkça yazılıysa gelecekteki jüri/tören tarihini son tarih olarak alma
+    closed_phrases = (
+        "call for application is now closed",
+        "call is now closed",
+        "applications are now closed",
+        "applications are closed",
+        "submissions are closed",
+        "basvurular sona ermistir",
+        "basvurular kapanmistir",
+        "basvuru suresi dolmustur",
+        "basvuru suresi sona ermistir",
+    )
+    today_str = datetime.utcnow().strftime("%Y-%m-%d")
+    if chosen_date >= today_str and any(p in normalize_text(text) for p in closed_phrases):
+        past_dates = [d for d in fallback_dates if d < today_str]
+        if past_dates:
+            return past_dates[-1]
+
+    return chosen_date
 
 
 def extract_dates_from_pdf(pdf_url):

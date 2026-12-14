@@ -348,5 +348,15 @@
     "baslangic": "2027-02-01",
     "bitis": "2027-05-31",
     "url": "https://www.ams.org/prizes-awards/paview.cgi?parent_id=33"
+  },
+  {
+    "id": "odul-bagep-g-bagep-2027-basvurular-acildi",
+    "kurum": "BAGEP",
+    "baslik": "Bilim Akademisi BAGEP Ödülleri (Çağrıyı incele ve başvur)",
+    "program_adi": "Bilim Akademisi BAGEP Ödülleri - Çağrıyı incele ve başvur",
+    "surekli_acik": false,
+    "baslangic": "2026-01-22",
+    "bitis": "2026-01-22",
+    "url": "https://bilimakademisi.org/bagep-2027-basvurular-acildi/"
   }
 ]

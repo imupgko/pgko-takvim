@@ -1,9 +1,14 @@
-name: Proje Çağrılarını Güncelle
+name: Çağrı ve Ödül Takvimini Güncelle
 
 on:
   schedule:
     # Her gün Türkiye saatiyle 09:00 (06:00 UTC)
     - cron: '0 6 * * *'
+  push:
+    branches:
+      - main
+    paths:
+      - manuel_oduller.json
   workflow_dispatch: # İstediğiniz zaman elle tetikleyebilmek için
 
 permissions:
@@ -24,10 +29,12 @@ jobs:
       - name: Gerekli kütüphaneleri yükle
         run: pip install requests beautifulsoup4 pypdf
 
-      - name: Çağrıları ve ödülleri çek
-        run: |
-          python fetch_calls.py
-          python fetch_awards.py
+      - name: Çağrıları çek
+        if: github.event_name != 'push'
+        run: python fetch_calls.py
+
+      - name: Ödülleri çek
+        run: python fetch_awards.py
 
       - name: Yeni çağrı ve ödüller için e-posta gönder
         env:
@@ -41,4 +48,5 @@ jobs:
           git config --global user.name "PGKO Bot"
           git config --global user.email "bot@pgko.local"
           git add cagrilar.json oduller.json
+          if [ -f kontrol_bekleyen.json ]; then git add kontrol_bekleyen.json; fi
           git diff --quiet && git diff --staged --quiet || (git commit -m "Otomatik çağrı ve ödül güncellemesi" && git push)

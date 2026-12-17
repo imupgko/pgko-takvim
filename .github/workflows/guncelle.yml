@@ -48,5 +48,5 @@ jobs:
           git config --global user.name "PGKO Bot"
           git config --global user.email "bot@pgko.local"
           git add cagrilar.json oduller.json
-          if [ -f kontrol_bekleyen.json ]; then git add kontrol_bekleyen.json; fi
+          if [ -f kontrol_bekleyen_oduller.json ]; then git add kontrol_bekleyen_oduller.json; fi
           git diff --quiet && git diff --staged --quiet || (git commit -m "Otomatik çağrı ve ödül güncellemesi" && git push)

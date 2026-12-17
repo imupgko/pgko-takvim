@@ -1,5 +1,55 @@
 [
   {
+    "id": "odul-diğer-l-or-al-unesco-t-rkiye-ulusal-progr",
+    "kurum": "Diğer",
+    "baslik": "L'Oréal-UNESCO Türkiye Ulusal Programı - L'Oréal Turkey 2026 Call for Applications",
+    "program_adi": "L'Oréal-UNESCO Türkiye Ulusal Programı - L'Oréal Turkey 2026 Call for Applications",
+    "surekli_acik": false,
+    "baslangic": "2026-02-02",
+    "bitis": "2026-02-06",
+    "url": "https://www.forwomeninscience.com/challenge/show/154"
+  },
+  {
+    "id": "odul-diğer-l-or-al-unesco-uluslararas-d-lleri-",
+    "kurum": "Diğer",
+    "baslik": "L'Oréal-UNESCO Uluslararası Ödülleri - International Awards in Physical Sciences, Mathematics",
+    "program_adi": "L'Oréal-UNESCO Uluslararası Ödülleri - International Awards in Physical Sciences, Mathematics",
+    "surekli_acik": false,
+    "baslangic": "2026-04-06",
+    "bitis": "2026-07-05",
+    "url": "https://www.forwomeninscience.com/challenge/show/158"
+  },
+  {
+    "id": "odul-diğer-odt-parlar-vakf-d-lleri",
+    "kurum": "Diğer",
+    "baslik": "ODTÜ Parlar Vakfı Ödülleri",
+    "program_adi": "ODTÜ Parlar Vakfı Ödülleri",
+    "surekli_acik": false,
+    "baslangic": "2026-08-01",
+    "bitis": "2026-08-31",
+    "url": "https://parlar.org.tr/sayfa-odul-basvurulari-10"
+  },
+  {
+    "id": "odul-diğer-ru-2026-yili-odul-basvurusu-55",
+    "kurum": "Diğer",
+    "baslik": "ODTÜ Parlar Duyurular - Ödüller (ODTÜ Parlar Duyurular - Ödülle)",
+    "program_adi": "ODTÜ Parlar Duyurular - Ödüller - ODTÜ Parlar Duyurular - Ödüller",
+    "surekli_acik": false,
+    "baslangic": "2026-08-01",
+    "bitis": "2026-08-31",
+    "url": "https://parlar.org.tr/duyuru-2026-yili-odul-basvurusu-55"
+  },
+  {
+    "id": "odul-diğer-eic-eit-european-prize-for-women-in",
+    "kurum": "Diğer",
+    "baslik": "EIC & EIT European Prize for Women Innovators",
+    "program_adi": "EIC & EIT European Prize for Women Innovators",
+    "surekli_acik": false,
+    "baslangic": "2026-09-02",
+    "bitis": "2026-12-01",
+    "url": "https://eic.ec.europa.eu/eic-prizes/european-prize-women-innovators-powered-eic-eit_en"
+  },
+  {
     "id": "odul-tüba-uba-akademi-odulleri-basvurusu",
     "kurum": "TÜBA",
     "baslik": "TÜBA Ödülleri - Uluslararası TÜBA Akademi Ödülleri (2026 Uluslararası TÜBA Akademi)",
@@ -28,26 +78,6 @@
     "baslangic": "2026-04-27",
     "bitis": "2026-05-18",
     "url": "https://proje.yok.gov.tr/tr/page/621"
-  },
-  {
-    "id": "odul-diğer-ru-2026-yili-odul-basvurusu-55",
-    "kurum": "Diğer",
-    "baslik": "ODTÜ Parlar Vakfı Ödülleri (2026 Yılı Ödül Başvurusu)",
-    "program_adi": "ODTÜ Parlar Vakfı - 2026 Yılı Ödül Başvurusu",
-    "surekli_acik": false,
-    "baslangic": "2026-08-01",
-    "bitis": "2026-08-31",
-    "url": "https://parlar.org.tr/duyuru-2026-yili-odul-basvurusu-55"
-  },
-  {
-    "id": "odul-diğer-eic-eit-european-prize-for-women-in",
-    "kurum": "Diğer",
-    "baslik": "EIC & EIT European Prize for Women Innovators",
-    "program_adi": "EIC & EIT European Prize for Women Innovators",
-    "surekli_acik": false,
-    "baslangic": "2026-09-02",
-    "bitis": "2026-12-01",
-    "url": "https://eic.ec.europa.eu/eic-prizes/european-prize-women-innovators-powered-eic-eit_en"
   },
   {
     "id": "odul-diğer-t-rkpatent-isif-uluslararas-bulu-d-",
@@ -258,26 +288,6 @@
     "baslangic": "2027-02-01",
     "bitis": "2027-05-31",
     "url": "https://www.ams.org/prizes-awards/paview.cgi?parent_id=34"
-  },
-  {
-    "id": "odul-diğer-l-or-al-unesco-t-rkiye-ulusal-progr",
-    "kurum": "Diğer",
-    "baslik": "L'Oréal-UNESCO Türkiye Ulusal Programı - L'Oréal Turkey 2026 Call for Applications",
-    "program_adi": "L'Oréal-UNESCO Türkiye Ulusal Programı - L'Oréal Turkey 2026 Call for Applications",
-    "surekli_acik": false,
-    "baslangic": "2026-02-02",
-    "bitis": "2026-02-06",
-    "url": "https://www.forwomeninscience.com/challenge/show/154"
-  },
-  {
-    "id": "odul-diğer-l-or-al-unesco-uluslararas-d-lleri-",
-    "kurum": "Diğer",
-    "baslik": "L'Oréal-UNESCO Uluslararası Ödülleri - International Awards in Physical Sciences, Mathematics",
-    "program_adi": "L'Oréal-UNESCO Uluslararası Ödülleri - International Awards in Physical Sciences, Mathematics",
-    "surekli_acik": false,
-    "baslangic": "2026-04-06",
-    "bitis": "2026-07-05",
-    "url": "https://www.forwomeninscience.com/challenge/show/158"
   },
   {
     "id": "odul-ams-ams-siam-norbert-wiener-prize-in-ap",

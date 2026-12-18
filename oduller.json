@@ -1,25 +1,5 @@
 [
   {
-    "id": "odul-diğer-l-or-al-unesco-t-rkiye-ulusal-progr",
-    "kurum": "Diğer",
-    "baslik": "L'Oréal-UNESCO Türkiye Ulusal Programı - L'Oréal Turkey 2026 Call for Applications",
-    "program_adi": "L'Oréal-UNESCO Türkiye Ulusal Programı - L'Oréal Turkey 2026 Call for Applications",
-    "surekli_acik": false,
-    "baslangic": "2026-02-02",
-    "bitis": "2026-02-06",
-    "url": "https://www.forwomeninscience.com/challenge/show/154"
-  },
-  {
-    "id": "odul-diğer-l-or-al-unesco-uluslararas-d-lleri-",
-    "kurum": "Diğer",
-    "baslik": "L'Oréal-UNESCO Uluslararası Ödülleri - International Awards in Physical Sciences, Mathematics",
-    "program_adi": "L'Oréal-UNESCO Uluslararası Ödülleri - International Awards in Physical Sciences, Mathematics",
-    "surekli_acik": false,
-    "baslangic": "2026-04-06",
-    "bitis": "2026-07-05",
-    "url": "https://www.forwomeninscience.com/challenge/show/158"
-  },
-  {
     "id": "odul-diğer-odt-parlar-vakf-d-lleri",
     "kurum": "Diğer",
     "baslik": "ODTÜ Parlar Vakfı Ödülleri",
@@ -48,6 +28,26 @@
     "baslangic": "2026-09-02",
     "bitis": "2026-12-01",
     "url": "https://eic.ec.europa.eu/eic-prizes/european-prize-women-innovators-powered-eic-eit_en"
+  },
+  {
+    "id": "odul-diğer-l-or-al-unesco-t-rkiye-ulusal-progr",
+    "kurum": "Diğer",
+    "baslik": "L'Oréal-UNESCO Türkiye Ulusal Programı - L'Oréal Turkey 2026 Call for Applications",
+    "program_adi": "L'Oréal-UNESCO Türkiye Ulusal Programı - L'Oréal Turkey 2026 Call for Applications",
+    "surekli_acik": false,
+    "baslangic": "2026-02-02",
+    "bitis": "2026-02-06",
+    "url": "https://www.forwomeninscience.com/challenge/show/154"
+  },
+  {
+    "id": "odul-diğer-l-or-al-unesco-uluslararas-d-lleri-",
+    "kurum": "Diğer",
+    "baslik": "L'Oréal-UNESCO Uluslararası Ödülleri - International Awards in Physical Sciences, Mathematics",
+    "program_adi": "L'Oréal-UNESCO Uluslararası Ödülleri - International Awards in Physical Sciences, Mathematics",
+    "surekli_acik": false,
+    "baslangic": "2026-04-06",
+    "bitis": "2026-07-05",
+    "url": "https://www.forwomeninscience.com/challenge/show/158"
   },
   {
     "id": "odul-tüba-uba-akademi-odulleri-basvurusu",

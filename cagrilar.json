@@ -236,7 +236,7 @@
     "program_adi": "ÇOKLU İŞBİRLİĞİ DESTEK PROGRAMLARI",
     "surekli_acik": false,
     "baslangic": "2026-12-04",
-    "bitis": "2026-12-18",
+    "bitis": "2026-12-23",
     "url": "https://tubitak.gov.tr/sites/default/files/2026-01/ep_brainhealth_ulusal_basvuru_kurallari_2026.pdf"
   },
   {
@@ -2685,6 +2685,15 @@
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-05-era-01"
   },
   {
+    "id": "ab-HORIZON-WIDERA-2027-05-ERA-03",
+    "kurum": "AB",
+    "baslik": "HORIZON-WIDERA-2027-05-ERA-03",
+    "program_adi": "Pillar III: Science comes to town 2029",
+    "baslangic": "2026-12-08",
+    "bitis": "2027-03-11",
+    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-widera-2027-05-era-03"
+  },
+  {
     "id": "ab-ERASMUS-SPORT-2027-SNCESE",
     "kurum": "AB",
     "baslik": "ERASMUS-SPORT-2027-SNCESE",
@@ -2989,15 +2998,6 @@
     "baslangic": "2026-10-13",
     "bitis": "2027-02-02",
     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-47"
-  },
-  {
-    "id": "ab-HORIZON-CL4-2027-01-MAT-PROD-50",
-    "kurum": "AB",
-    "baslik": "HORIZON-CL4-2027-01-MAT-PROD-50",
-    "program_adi": "European network for upscaling venture builders’ roles in research performing organisations (CSA)",
-    "baslangic": "2026-10-13",
-    "bitis": "2027-02-02",
-    "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-50"
   },
   {
     "id": "ab-HORIZON-CL6-2026-02-COMMUNITIES-01",
@@ -3338,8 +3338,8 @@
     "baslik": "1002-A HIZLI DESTEK MODÜLÜ",
     "program_adi": "1002 - HIZLI DESTEK PROGRAMI",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "https://tubitak.gov.tr/tr/destekler/akademik/ulusal-destek-programlari/1002-hizli-destek-modulu"
   },
   {
@@ -3348,8 +3348,8 @@
     "baslik": "1002-B ACİL DESTEK MODÜLÜ",
     "program_adi": "1002 - HIZLI DESTEK PROGRAMI",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "https://tubitak.gov.tr/tr/destekler/akademik/ulusal-destek-programlari/1002-b-acil-destek-modulu"
   },
   {
@@ -3358,8 +3358,8 @@
     "baslik": "ULUSAL YENİ FİKİRLER VE ÜRÜNLER ARAŞTIRMA DESTEK PROGRAMI",
     "program_adi": "1005 - ULUSAL YENİ FİKİRLER VE ÜRÜNLER ARAŞTIRMA DESTEK PROGRAMI",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "https://tubitak.gov.tr/tr/destekler/akademik/ulusal-destek-programlari/1005-ulusal-yeni-fikirler-ve-urunler-arastirma-destek-programi"
   },
   {
@@ -3368,8 +3368,8 @@
     "baslik": "3005-A POLİTİKA GELİŞTİRME MODÜLÜ",
     "program_adi": "3005 - SOSYAL VE BEŞERİ BİLİMLERDE YENİLİKÇİ ÇÖZÜMLER ARAŞTIRMA PROJELERİ DESTEKLEME PROGRAMI",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "https://ardeb-pbs.tubitak.gov.tr/"
   },
   {
@@ -3378,8 +3378,8 @@
     "baslik": "3005-B TEKNOLOJİK İLERLEMELERİN TOPLUMSAL ETKİLERİ MODÜLÜ",
     "program_adi": "3005 - SOSYAL VE BEŞERİ BİLİMLERDE YENİLİKÇİ ÇÖZÜMLER ARAŞTIRMA PROJELERİ DESTEKLEME PROGRAMI",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "https://ardeb-pbs.tubitak.gov.tr/"
   },
   {
@@ -3388,8 +3388,8 @@
     "baslik": "KARİYER GELİŞTİRME PROGRAMI",
     "program_adi": "3501 - KARİYER GELİŞTİRME PROGRAMI",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "https://tubitak.gov.tr/tr/destekler/akademik/ulusal-destek-programlari/3501-kariyer-gelistirme-programi"
   },
   {
@@ -3398,8 +3398,8 @@
     "baslik": "1004 Platformları İle İş Birliği Çağrısı",
     "program_adi": "BİLİMSEL VE TEKNOLOJİK ARAŞTIRMA PROJELERİ - ÖZEL ÇAĞRILAR",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "https://tubitak.gov.tr/sites/default/files/2024-08/1004_platformlari_ile_isbirligi_cagrisi_bilgi_notu.pdf"
   },
   {
@@ -3408,8 +3408,8 @@
     "baslik": "4001 - A Ulusal Yarışma/Etkinlik Katılım Desteği (3. Dönem)",
     "program_adi": "4001 ULUSAL VE ULUSLARARASI YARIŞMA/ETKİNLİK KATILIM DESTEĞİ",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "https://tubitak.gov.tr/4001"
   },
   {
@@ -3418,8 +3418,8 @@
     "baslik": "4001- B Uluslararası Yarışma/Etkinlik Katılım Desteği (3. Dönem)",
     "program_adi": "4001 ULUSAL VE ULUSLARARASI YARIŞMA/ETKİNLİK KATILIM DESTEĞİ",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "https://tubitak.gov.tr/4001"
   },
   {
@@ -3428,8 +3428,8 @@
     "baslik": "4003-T Atölye Kurulum ve Faaliyet Dönemi Projesi Çağrısı",
     "program_adi": "4003-T MİLLİ TEKNOLOJİ ATÖLYELERİ DESTEK PROGRAMI",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "https://tubitak.gov.tr/tr/destekler/bilim-toplum/ulusal-destek-programlari/milli-teknoloji-atolyeleri-proje-destegi"
   },
   {
@@ -3438,8 +3438,8 @@
     "baslik": "2515 - COST Aksiyon Üyeleri Ar-Ge Destek Programı",
     "program_adi": "COST DESTEKLERİ",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "https://www.tubitak.gov.tr/tr/kurumsal/uluslararasi/cok-tarafli-programlar/cost/icerik-2515-cost-aksiyon-uyeleri-ar-ge-destek-programi"
   },
   {
@@ -3448,8 +3448,8 @@
     "baslik": "COST Aksiyonu Yönetim Komitesi (Management Committee-MC) Katılım Başvurusu - Destek Mektubu ile Başvuru",
     "program_adi": "COST DESTEKLERİ",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "https://tubitak.gov.tr/tr/destekler/uluslararasi-birlikleri/coklu-birligi-programlari/cost-bilim-ve-teknolojide-avrupa-isbirligi"
   },
   {
@@ -3458,8 +3458,8 @@
     "baslik": "COST Aksiyonu Yönetim Komitesi (Management Committee-MC) Katılım Başvurusu - Devam Eden/Tamamlanmış Proje ile Başvuru",
     "program_adi": "COST DESTEKLERİ",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "https://tubitak.gov.tr/tr/destekler/uluslararasi-birlikleri/coklu-birligi-programlari/cost-bilim-ve-teknolojide-avrupa-isbirligi"
   },
   {
@@ -3468,8 +3468,8 @@
     "baslik": "IRASME",
     "program_adi": "ÇOKLU İŞBİRLİĞİ DESTEK PROGRAMLARI",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "https://tubitak.gov.tr/sites/default/files/2025-06/IRASME_Ulusal_Surecler_Dokumani.pdf"
   },
   {
@@ -3478,9 +3478,19 @@
     "baslik": "CORNET",
     "program_adi": "ÇOKLU İŞBİRLİĞİ DESTEK PROGRAMLARI",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "https://tubitak.gov.tr/sites/default/files/2026-02/CORNET-Ulusal_Kurallar_Dokumani.pdf"
+  },
+  {
+    "id": "tubitak-uidb-13912",
+    "kurum": "TÜBİTAK",
+    "baslik": "PRIMA 2026 Yılı Çağrısı 2. Aşama Ulusal Başvurusu",
+    "program_adi": "ÇOKLU İŞBİRLİĞİ DESTEK PROGRAMLARI",
+    "surekli_acik": false,
+    "baslangic": "2026-12-18",
+    "bitis": "2027-01-07",
+    "url": "https://tubitak.gov.tr/sites/default/files/2026-03/PRIMA_2026_Ulusal_Basvuru_Kurallari.pdf"
   },
   {
     "id": "tubitak-uidb-180",
@@ -3488,8 +3498,8 @@
     "baslik": "2501 - Araştırma Projeleri - ABD Ulusal Bilim Vakfı (NSF) ile İkili İşbirliği Programı",
     "program_adi": "İKİLİ İŞBİRLİĞİ DESTEK PROGRAMLARI",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "http://www.tubitak.gov.tr/tr/kurumsal/uluslararasi/ikili-isbirligi-destekleri/2501/icerik-2501-abd-ulusal-bilim-vakfi-nsf-ile-ikili-isbirligi-programi"
   },
   {
@@ -3498,8 +3508,8 @@
     "baslik": "2502 - Araştırma Projeleri - Bulgaristan Bilimler Akademisi (BAS) ile İkili İşbirliği Programı",
     "program_adi": "İKİLİ İŞBİRLİĞİ DESTEK PROGRAMLARI",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "https://tubitak.gov.tr/tr/destekler/uluslararasi-birlikleri/ikili-birligi-programlari/2502-bulgaristan-bilimler-akademisi-bas-ile-ikili-isbirligi-programi"
   },
   {
@@ -3508,8 +3518,8 @@
     "baslik": "2507 - Araştırma Projeleri - Almanya Araştırmalar Konseyi (DFG) ile İkili İşbirliği Programı",
     "program_adi": "İKİLİ İŞBİRLİĞİ DESTEK PROGRAMLARI",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "https://tubitak.gov.tr/sites/default/files/2024-08/2507_TUBITAK_DFG_CfP_standingopen.pdf"
   },
   {
@@ -3518,8 +3528,8 @@
     "baslik": "2501 - Ar-Ge ve Yenilik Projeleri - ABD Ulusal Bilim Vakfı (NSF) ile İkili İşbirliği Programı",
     "program_adi": "İKİLİ İŞBİRLİĞİ DESTEK PROGRAMLARI",
     "surekli_acik": true,
-    "baslangic": "2026-12-18",
-    "bitis": "2026-12-18",
+    "baslangic": "2026-12-19",
+    "bitis": "2026-12-19",
     "url": "http://www.tubitak.gov.tr/tr/kurumsal/uluslararasi/ikili-isbirligi-destekleri/2501/icerik-2501-abd-ulusal-bilim-vakfi-nsf-ile-ikili-isbirligi-programi"
   },
   {
@@ -3643,13 +3653,13 @@
     "url": "https://tbys.tuseb.gov.tr/"
   },
   {
-    "id": "istka-5ed3f36892a6e109b6c26e22e6a9f767d35d-pdf",
+    "id": "istka-78c684d437f5aeefaf24a748e501ddcf23dd-pdf",
     "kurum": "İSTKA",
-    "baslik": "YARATICI EKONOMİNİN GÜÇLENDİRİLMESİ MALİ DESTEK PROGRAMI",
-    "program_adi": "YARATICI EKONOMİNİN GÜÇLENDİRİLMESİ MALİ DESTEK PROGRAMI",
+    "baslik": "Yaratıcı Ekonominin Güçlendirilmesi Mali Destek Programı Rehberi:...",
+    "program_adi": "Yaratıcı Ekonominin Güçlendirilmesi Mali Destek Programı Rehberi: İSTKA/2026/YEG",
     "surekli_acik": false,
-    "baslangic": "2026-09-22",
+    "baslangic": "2026-10-02",
     "bitis": "2026-12-04",
-    "url": "https://istka.org.tr/Archive/Content/f77c5ed3f36892a6e109b6c26e22e6a9f767d35d.pdf"
+    "url": "https://istka.org.tr/Archive/Content/ce0878c684d437f5aeefaf24a748e501ddcf23dd.pdf"
   }
 ]
